@@ -469,7 +469,7 @@
     position: relative;
   }
   #s06 .code-block::before {
-    content: "policy_scraper.ts";
+    content: "vector_intel.ts";
     position: absolute;
     top: -10px;
     left: 18px;
@@ -1063,7 +1063,7 @@
   <a href="#s12" data-slide="12" title="Closing"></a>
 </nav>
 
-<div class="ribbon">↓ Scroll · Press → to advance</div>
+<div class="ribbon">↓ SCROLL · ← → KEYS</div>
 
 <main class="deck">
 
@@ -1077,35 +1077,34 @@
     <div class="slide__body">
       <div class="title-grid">
         <div>
-          <div class="eyebrow"><span class="bar"></span>A new operating layer for American healthcare</div>
+          <div class="eyebrow"><span class="bar"></span>Autonomous care operations</div>
           <h1 class="display" style="margin-top: 28px;">
             Autonomous<br />
             Prior-Auth<br />
-            <em>Engine.</em>
+            Engine.
           </h1>
           <p class="subhead" style="margin-top: 36px; max-width: 60ch;">
-            Replacing fourteen-day fax loops with a five-minute,
-            doctor-supervised, fully traceable approval pipeline — built for
-            the next generation of psychiatric care.
+            Collapsing the 14-day prior-authorization nightmare into a
+            5-minute, real-time, doctor-supervised transaction.
           </p>
         </div>
 
         <div class="title-meta">
           <div class="title-meta__item">
-            <div class="k">Authors</div>
-            <div class="v">Legion Health Engineering</div>
+            <div class="k">By</div>
+            <div class="v">Legion Health</div>
           </div>
           <div class="title-meta__item">
-            <div class="k">Edition</div>
-            <div class="v">YC Demo Day — 2026</div>
+            <div class="k">Stack</div>
+            <div class="v">Vercel · xAI · Inngest</div>
           </div>
           <div class="title-meta__item">
             <div class="k">Status</div>
             <div class="v">Production · Live</div>
           </div>
           <div class="title-meta__item">
-            <div class="k">Filed under</div>
-            <div class="v">Health-tech / Automation</div>
+            <div class="k">Focus</div>
+            <div class="v">Psychiatric care</div>
           </div>
         </div>
       </div>
@@ -1122,8 +1121,8 @@
   <!-- =================== SLIDE 2 — PRISON =================== -->
   <section class="slide" id="s02">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;CHAPTER ONE</span>
-      <span>THE PROBLEM</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;01 · PROBLEM</span>
+      <span>THE ADMINISTRATIVE PRISON</span>
     </div>
 
     <div class="slide__body">
@@ -1131,15 +1130,16 @@
         <div>
           <div class="eyebrow"><span class="bar"></span>The Administrative Prison</div>
           <h2 class="headline" style="margin-top: 22px;">
-            Patients wait.<br />
-            <em>Insurers stall.</em><br />
-            Clinicians drown<br />
-            in paperwork.
+            Millions of patients,<br />
+            stuck in a holding<br />
+            pattern — by their<br />
+            own insurance.
           </h2>
           <p class="lede" style="margin-top: 32px;">
-            Prior authorization is the silent tax of American medicine — a
-            human-mediated negotiation between forms, faxes, and call-center
-            queues. It costs the system billions and patients their care.
+            Prior authorization forces clinicians to print, manually check,
+            and fax clinical notes to insurers for every psychiatric
+            medication or procedure. Patients sit in the dark. Doctors lose
+            their day. The system runs on friction.
           </p>
         </div>
 
@@ -1147,30 +1147,30 @@
           <div class="stat-row">
             <div class="idx">01</div>
             <div>
-              <div class="big">14 days</div>
+              <div class="big">7–14 days</div>
               <div class="label">
-                Average turnaround time before a patient knows whether they're
-                covered for a single psychiatric medication.
+                Patients wait in complete darkness before learning whether
+                their care is covered.
               </div>
             </div>
           </div>
           <div class="stat-row">
             <div class="idx">02</div>
             <div>
-              <div class="big">$93B</div>
+              <div class="big">95%</div>
               <div class="label">
-                Annual U.S. administrative spend tied to prior-auth and
-                insurance arbitration workflows.
+                Of a clinician's day lost to administrative labor — printing,
+                checking, faxing.
               </div>
             </div>
           </div>
           <div class="stat-row">
             <div class="idx">03</div>
             <div>
-              <div class="big">14 hrs/wk</div>
+              <div class="big">$0</div>
               <div class="label">
-                Time the average physician loses to paperwork that no patient
-                ever sees.
+                Visibility into the actual cost of care, offered to the
+                patient before treatment begins.
               </div>
             </div>
           </div>
@@ -1179,8 +1179,8 @@
             <div>
               <div class="big">0%</div>
               <div class="label">
-                Pricing transparency offered to the patient at the point of
-                care — for a service they will pay for.
+                Patient agency — over status, cost, or clinical reasoning —
+                inside the current workflow.
               </div>
             </div>
           </div>
@@ -1190,109 +1190,110 @@
 
     <div class="slide__chrome-bottom">
       <span>02 / 12 — PROBLEM</span>
-      <span>WAIT · COST · OPACITY · LABOR</span>
+      <span>WAIT · LABOR · OPACITY · ZERO AGENCY</span>
     </div>
   </section>
 
   <!-- =================== SLIDE 3 — AGENCY =================== -->
   <section class="slide" id="s03">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;CHAPTER TWO</span>
-      <span>THE THESIS</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;02 · SOLUTION</span>
+      <span>PATIENT AGENCY</span>
     </div>
 
     <div class="slide__body">
-      <div class="eyebrow"><span class="bar"></span>Unlocking Patient Agency</div>
+      <div class="eyebrow"><span class="bar"></span>Flipping the script for the patient</div>
       <h2 class="headline" style="margin-top: 22px; max-width: 22ch;">
-        Three rights<br />
-        every patient deserves —<br />
-        <em>and rarely receives.</em>
+        Three things every<br />
+        patient should have —<br />
+        and never does.
       </h2>
 
       <div class="three-col">
         <div class="agency-cell">
           <div class="num">001</div>
           <div class="ic"><i class="fa-regular fa-eye"></i></div>
-          <div class="title">Visibility.</div>
+          <div class="title">Live Visibility.</div>
           <div class="copy">
-            Real-time status on every approval, every denial, every appeal —
-            instead of waiting in a queue for a fax that may never arrive.
+            A real-time dashboard showing approval progress at every stage —
+            instead of two weeks of silence on a payer queue.
           </div>
         </div>
         <div class="agency-cell">
           <div class="num">002</div>
-          <div class="ic"><i class="fa-solid fa-coins"></i></div>
-          <div class="title">Cost Control.</div>
+          <div class="ic"><i class="fa-solid fa-language"></i></div>
+          <div class="title">Plain English.</div>
           <div class="copy">
-            Transparent, line-itemized pricing — including patient
-            responsibility — before treatment begins, not six weeks after.
+            Coverage terms and clinical reasoning translated into language the
+            patient can actually understand — at the point of decision.
           </div>
         </div>
         <div class="agency-cell">
           <div class="num">003</div>
-          <div class="ic"><i class="fa-regular fa-folder-open"></i></div>
-          <div class="title">Data Ownership.</div>
+          <div class="ic"><i class="fa-solid fa-coins"></i></div>
+          <div class="title">Upfront Cost.</div>
           <div class="copy">
-            A portable, plain-language record of every clinical decision and
-            insurer interaction — owned by the patient, not the payer.
+            Transparent patient responsibility shown before treatment begins,
+            not in a bill six weeks after the fact.
           </div>
         </div>
       </div>
     </div>
 
     <div class="slide__chrome-bottom">
-      <span>03 / 12 — THESIS</span>
-      <span>VISIBILITY · COST · OWNERSHIP</span>
+      <span>03 / 12 — SOLUTION</span>
+      <span>VISIBILITY · TRANSLATION · COST</span>
     </div>
   </section>
 
   <!-- =================== SLIDE 4 — HUMANS TO TOKENS =================== -->
   <section class="slide" id="s04">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;CHAPTER THREE</span>
-      <span>THE STRATEGY</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;03 · STRATEGY</span>
+      <span>HUMANS TO TOKENS</span>
     </div>
 
     <div class="slide__body">
-      <div class="eyebrow"><span class="bar"></span>The "Humans to Tokens" Strategy</div>
+      <div class="eyebrow"><span class="bar"></span>Humans to Tokens</div>
       <h2 class="headline" style="margin-top: 22px; max-width: 24ch;">
-        Every form, fax, and phone call —<br />
-        <em>now a token in a pipeline.</em>
+        Shifting clinical operations<br />
+        from humans — to tokens.
       </h2>
       <p class="lede" style="margin-top: 24px;">
-        Prior-auth has always been an interpretation problem dressed up as a
-        paperwork problem. We turn the clinical loop into a typed sequence of
-        events — observable, reproducible, and machine-mediated end to end.
+        The engine listens to a virtual consult, uses AI to extract the
+        relevant ICD-10 codes, and maps them against the insurer's live
+        policy — collapsing fourteen days of fax and phone work into a single
+        real-time transaction.
       </p>
 
       <div class="ht-grid">
         <div class="ht-side left">
-          <div class="tag">Before — Human Loop</div>
+          <div class="tag">Before — Human Loop · 7–14 Days</div>
           <div class="ht-head">
             Manual.<br />
-            <em>Opaque.</em>
+            Opaque.
           </div>
           <ul>
-            <li><span class="idx">a</span><span>Clinician hand-writes justification on intake form.</span></li>
-            <li><span class="idx">b</span><span>Office staff faxes packet to a payer-specific number.</span></li>
-            <li><span class="idx">c</span><span>Payer routes form into an opaque review queue.</span></li>
-            <li><span class="idx">d</span><span>Two-week silence — patient calls, gets a queue position.</span></li>
-            <li><span class="idx">e</span><span>Decision returned by mail; appeal cycle starts manually.</span></li>
+            <li><span class="idx">a</span><span>Clinician hand-writes clinical notes after the consult.</span></li>
+            <li><span class="idx">b</span><span>Office staff prints, checks, and faxes the packet.</span></li>
+            <li><span class="idx">c</span><span>Payer routes the form into an opaque review queue.</span></li>
+            <li><span class="idx">d</span><span>Patient waits 7–14 days with no status, no cost, no agency.</span></li>
+            <li><span class="idx">e</span><span>Decision returned by mail; the appeal cycle starts manually.</span></li>
           </ul>
         </div>
 
         <div class="ht-side right">
-          <div class="tag">After — Tokenized Pipeline</div>
+          <div class="tag">After — Token Stream · 5 Minutes</div>
           <div class="ht-head">
             Structured.<br />
-            <em>Auditable.</em>
+            Auditable.
           </div>
           <ul>
-            <li><span class="idx">a</span><span>Intake captured as a typed Encounter event.</span></li>
-            <li><span class="idx">b</span><span>Policy resolved via dynamic scrape + LLM extraction.</span></li>
-            <li><span class="idx">c</span><span>Inngest orchestrates a deterministic agent graph.</span></li>
-            <li><span class="idx">d</span><span>Clinician signs only at the human-in-the-loop gate.</span></li>
-            <li><span class="idx">e</span><span>Approval / denial returned as a structured artifact.</span></li>
+            <li><span class="idx">a</span><span>Engine listens to the virtual consult in real time.</span></li>
+            <li><span class="idx">b</span><span>AI extracts ICD-10 codes and clinical signals.</span></li>
+            <li><span class="idx">c</span><span>Vector scraper resolves the payer's current policy.</span></li>
+            <li><span class="idx">d</span><span>Inngest orchestrates the deterministic agent graph.</span></li>
+            <li><span class="idx">e</span><span>Doctor signs at the gate · patient sees it on the dashboard.</span></li>
           </ul>
         </div>
       </div>
@@ -1300,14 +1301,14 @@
 
     <div class="slide__chrome-bottom">
       <span>04 / 12 — STRATEGY</span>
-      <span>FROM HUMAN LOOP → TOKEN STREAM</span>
+      <span>14 DAYS → 5 MINUTES</span>
     </div>
   </section>
 
   <!-- =================== SLIDE 5 — PIPELINE =================== -->
   <section class="slide" id="s05">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;CHAPTER FOUR</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;04 · ENGINE</span>
       <span>THE PIPELINE</span>
     </div>
 
@@ -1316,15 +1317,14 @@
         <div style="grid-column: 1 / span 7;">
           <div class="eyebrow"><span class="bar"></span>The 10-Step Autonomous Pipeline</div>
           <h2 class="headline" style="margin-top: 22px;">
-            A clinical workflow,<br />
-            <em>written as a function.</em>
+            One clinical workflow.<br />
+            Ten deterministic steps.
           </h2>
         </div>
         <div style="grid-column: 9 / span 4;">
           <p class="body-sm">
-            Every patient encounter passes through ten deterministic stages —
-            each idempotent, each observable, each rerunnable. The pipeline is
-            the product.
+            Each step is idempotent, observable, and replayable. The pipeline
+            is the product — and the audit trail.
           </p>
         </div>
       </div>
@@ -1332,33 +1332,33 @@
       <div class="pipeline">
         <div class="step" style="--i:1">
           <div class="num">01</div>
-          <div class="name">Intake</div>
-          <div class="desc">Patient submits encounter via the Agency dashboard; structured Encounter event emitted.</div>
-          <div class="stack">VERCEL · TYPED-FORMS</div>
+          <div class="name">Consult Capture</div>
+          <div class="desc">The engine listens to the virtual visit and captures it as a structured encounter event.</div>
+          <div class="stack">VERCEL · LIVE TRANSCRIPT</div>
         </div>
         <div class="step" style="--i:2">
           <div class="num">02</div>
-          <div class="name">NPI Validation</div>
-          <div class="desc">Provider identity verified against the national NPI registry; downstream auth is gated by this check.</div>
-          <div class="stack">CMS · NPI REGISTRY</div>
+          <div class="name">ICD-10 Extraction</div>
+          <div class="desc">AI pulls the relevant diagnostic codes and clinical signals directly from the consult.</div>
+          <div class="stack">xAI · CODING</div>
         </div>
         <div class="step" style="--i:3">
           <div class="num">03</div>
-          <div class="name">Policy Scrape</div>
-          <div class="desc">Dynamic scraper pulls the payer's current criteria document for the requested medication.</div>
-          <div class="stack">PUPPETEER · S3</div>
+          <div class="name">NPI Validation</div>
+          <div class="desc">Provider identity verified against the national NPI registry before anything downstream runs.</div>
+          <div class="stack">CMS · NPI REGISTRY</div>
         </div>
         <div class="step" style="--i:4">
           <div class="num">04</div>
-          <div class="name">Policy Extraction</div>
-          <div class="desc">xAI parses the policy into a typed criteria tree — required diagnoses, prior failures, dose ceilings.</div>
-          <div class="stack">xAI · GROK-CLASSIFY</div>
+          <div class="name">Policy Resolution</div>
+          <div class="desc">Our vector intelligence scraper resolves the payer's current criteria for the requested treatment.</div>
+          <div class="stack">VECTOR · DAILY DELTA</div>
         </div>
         <div class="step" style="--i:5">
           <div class="num">05</div>
-          <div class="name">Clinical Reasoning</div>
-          <div class="desc">Agent compares the encounter against the criteria tree and drafts a structured justification.</div>
-          <div class="stack">xAI · AGENT-GRAPH</div>
+          <div class="name">Policy Mapping</div>
+          <div class="desc">ICD-10 codes and clinical signals mapped against the typed criteria tree for the payer.</div>
+          <div class="stack">xAI · STRUCTURED</div>
         </div>
         <div class="step" style="--i:6">
           <div class="num">06</div>
@@ -1369,25 +1369,25 @@
         <div class="step" style="--i:7">
           <div class="num">07</div>
           <div class="name">Doctor-in-the-Loop</div>
-          <div class="desc">Licensed clinician reviews the draft, edits if needed, and signs cryptographically.</div>
-          <div class="stack">HUMAN GATE · SIG</div>
+          <div class="desc">Edge cases or inconsistencies halt the workflow. A licensed clinician reviews and signs.</div>
+          <div class="stack">HUMAN GATE · SIGNED</div>
         </div>
         <div class="step" style="--i:8">
           <div class="num">08</div>
           <div class="name">Submission</div>
-          <div class="desc">Signed packet posted to the payer endpoint; correlation IDs persisted for audit.</div>
+          <div class="desc">Signed packet posted to the payer endpoint. Correlation IDs persisted for full audit.</div>
           <div class="stack">INNGEST · RETRY</div>
         </div>
         <div class="step" style="--i:9">
           <div class="num">09</div>
-          <div class="name">Tracking</div>
-          <div class="desc">Webhook + scheduled poll keep the dashboard state current; patient receives push updates.</div>
+          <div class="name">Live Tracking</div>
+          <div class="desc">Webhook + scheduled poll keep the dashboard current. Patient sees every state transition.</div>
           <div class="stack">INNGEST · CRON</div>
         </div>
         <div class="step" style="--i:10">
           <div class="num">10</div>
-          <div class="name">Resolution</div>
-          <div class="desc">Approval, denial, or appeal returned as a typed artifact; patient receives a plain-language summary.</div>
+          <div class="name">Plain-English Resolution</div>
+          <div class="desc">Approval, denial, or appeal returned and translated to language the patient can act on.</div>
           <div class="stack">xAI · TRANSLATE</div>
         </div>
       </div>
@@ -1402,25 +1402,25 @@
   <!-- =================== SLIDE 6 — POLICY SCRAPER =================== -->
   <section class="slide" id="s06">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;CHAPTER FIVE</span>
-      <span>TECHNICAL MOAT</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;05 · MOAT</span>
+      <span>VECTOR INTELLIGENCE</span>
     </div>
 
     <div class="slide__body">
       <div class="grid-12">
         <div style="grid-column: 1 / span 7;">
-          <div class="eyebrow"><span class="bar"></span>Dynamic Policy Scraper</div>
+          <div class="eyebrow"><span class="bar"></span>The Data Moat</div>
           <h2 class="headline" style="margin-top: 22px;">
-            Insurer policy is<br />
-            <em>a moving target.</em><br />
-            We treat it like one.
+            Insurance rules change<br />
+            every month. Our rules<br />
+            never break.
           </h2>
         </div>
         <div style="grid-column: 9 / span 4;">
           <p class="body-sm">
-            Every payer publishes coverage criteria as unstructured PDFs and
-            ever-changing portal pages. We re-scrape, re-parse, and re-index
-            them daily — so an approval is never written against a stale rule.
+            Our vector intelligence scraper constantly monitors payor policy
+            updates — embedding, diffing, and re-indexing them as they ship.
+            Every approval is written against the live rule, never a stale one.
           </p>
         </div>
       </div>
@@ -1428,72 +1428,76 @@
       <div class="scrape-grid">
         <div>
           <div class="code-block">
-<span class="c">// 1. Locate the live policy doc for a payer/drug pair</span>
-<span class="k">const</span> doc = <span class="k">await</span> scraper.<span class="s">resolve</span>({
-  payer: <span class="s">"aetna"</span>,
-  drug:  <span class="s">"sertraline-50mg"</span>,
-  asOf:  <span class="s">"2026-06-13"</span>,
+<span class="c">// 1. Resolve the live policy for a payer/treatment pair</span>
+<span class="k">const</span> policy = <span class="k">await</span> vector.<span class="s">resolve</span>({
+  payer:     <span class="s">"aetna"</span>,
+  treatment: <span class="s">"sertraline-50mg"</span>,
+  asOf:      <span class="s">"2026-06-13"</span>,
 });
 
-<span class="c">// 2. Hand the raw policy to xAI for typed extraction</span>
-<span class="k">const</span> criteria = <span class="k">await</span> xai.<span class="s">extractCriteria</span>(doc, {
-  schema: PriorAuthCriteria,
-  trace:  true,
+<span class="c">// 2. Map extracted ICD-10 codes against criteria</span>
+<span class="k">const</span> verdict = <span class="k">await</span> xai.<span class="s">map</span>({
+  codes:    encounter.icd10,
+  criteria: policy.criteria,
+  trace:    true,
 });
 
-<span class="c">// 3. Compare against the patient encounter</span>
-<span class="k">return</span> reasoner.<span class="s">evaluate</span>(encounter, criteria);
+<span class="c">// 3. Decide or halt for doctor-in-the-loop</span>
+<span class="k">return</span> verdict.confident
+  ? submit(verdict)
+  : escalate(verdict);
           </div>
 
           <ul class="feature-list">
-            <li><i class="fa-solid fa-rotate"></i><span>Daily delta-scrape across 200+ payer policy domains.</span></li>
+            <li><i class="fa-solid fa-rotate"></i><span>Continuous monitoring — payor updates indexed as they ship.</span></li>
             <li><i class="fa-solid fa-shield-halved"></i><span>Versioned criteria trees — every approval is reproducible.</span></li>
-            <li><i class="fa-solid fa-bolt"></i><span>Sub-2-second resolution from policy URL → typed schema.</span></li>
+            <li><i class="fa-solid fa-bolt"></i><span>Sub-second resolution from policy URL to typed schema.</span></li>
           </ul>
         </div>
 
         <div>
           <h3 class="display" style="font-size: clamp(64px, 7vw, 120px); line-height: 0.9;">
-            200+<br />
-            <em style="font-size: 0.5em;">payer policies, parsed live.</em>
+            Vector<br />
+            intel.
           </h3>
           <p class="lede" style="margin-top: 32px;">
-            The wedge isn't the model — it's the harness around it. xAI's
-            reasoning makes the unstructured legible; our scraper, schema, and
-            audit trail make it actionable.
+            This is the wedge: not a model wrapper, but a live index of every
+            payor policy on the market — with the audit trail to prove which
+            rule decided which case, on which day.
           </p>
         </div>
       </div>
     </div>
 
     <div class="slide__chrome-bottom">
-      <span>06 / 12 — TECHNICAL MOAT</span>
-      <span>SCRAPE · EXTRACT · INDEX · REPLAY</span>
+      <span>06 / 12 — DATA MOAT</span>
+      <span>MONITOR · EMBED · INDEX · REPLAY</span>
     </div>
   </section>
 
   <!-- =================== SLIDE 7 — DOCTORS IN THE LOOP =================== -->
   <section class="slide" id="s07">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;CHAPTER SIX</span>
-      <span>CLINICAL INTEGRITY</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;06 · SAFETY</span>
+      <span>DOCTOR-IN-THE-LOOP</span>
     </div>
 
     <div class="slide__body">
       <div class="grid-12" style="align-items: end;">
         <div style="grid-column: 1 / span 7;">
-          <div class="eyebrow"><span class="bar"></span>Doctors in the Loop</div>
+          <div class="eyebrow"><span class="bar"></span>The Safety Envelope</div>
           <h2 class="headline" style="margin-top: 22px;">
             Automated to the<br />
             decision boundary —<br />
-            <em>then a human signs.</em>
+            never past it.
           </h2>
         </div>
         <div style="grid-column: 9 / span 4;">
           <p class="body-sm">
-            We don't replace the clinician. We remove every minute of paperwork
-            from the path between their judgment and the patient — and we
-            stand a hard wall at every gate where licensure is required.
+            The AI compiles the paperwork autonomously, but enforces a strict
+            doctor-in-the-loop validation gate. On any edge case or
+            inconsistency, the workflow halts for a licensed provider's
+            sign-off. Production-ready AI, built for clinical reality.
           </p>
         </div>
       </div>
@@ -1505,23 +1509,23 @@
               <span class="ic">01</span>
               <div>
                 <div class="nm">NPI Validation Gate</div>
-                <div class="body-sm" style="margin-top: 4px;">Every provider verified against the national NPI registry before any submission is generated.</div>
+                <div class="body-sm" style="margin-top: 4px;">Every provider verified against the national NPI registry before a single submission is generated.</div>
               </div>
               <span class="st">Enforced</span>
             </li>
             <li>
               <span class="ic">02</span>
               <div>
-                <div class="nm">Cryptographic Sign-Off</div>
-                <div class="body-sm" style="margin-top: 4px;">Clinicians sign the final packet with a per-encounter cryptographic credential.</div>
+                <div class="nm">Edge-Case Halt</div>
+                <div class="body-sm" style="margin-top: 4px;">Inconsistency between consult, codes, or policy? The pipeline halts and routes to a human reviewer.</div>
               </div>
               <span class="st">Enforced</span>
             </li>
             <li>
               <span class="ic">03</span>
               <div>
-                <div class="nm">Drug Class Safety Rails</div>
-                <div class="body-sm" style="margin-top: 4px;">Controlled-substance and high-risk classes require explicit human override and reason code.</div>
+                <div class="nm">Clinician Sign-Off</div>
+                <div class="body-sm" style="margin-top: 4px;">Every outgoing packet signed by a licensed provider — no silent auto-submissions, ever.</div>
               </div>
               <span class="st">Enforced</span>
             </li>
@@ -1529,7 +1533,7 @@
               <span class="ic">04</span>
               <div>
                 <div class="nm">Full Audit Trail</div>
-                <div class="body-sm" style="margin-top: 4px;">Every prompt, decision, and edit retained for replay — for the payer, the patient, and the regulator.</div>
+                <div class="body-sm" style="margin-top: 4px;">Every prompt, decision, and edit retained for replay — for the payor, the patient, and the regulator.</div>
               </div>
               <span class="st">Enforced</span>
             </li>
@@ -1539,43 +1543,43 @@
         <div>
           <h3 class="display" style="font-size: clamp(64px, 7vw, 132px);">
             100%<br />
-            <em style="font-size: 0.42em;">human-signed.</em>
+            doctor-signed.
           </h3>
           <p class="lede" style="margin-top: 32px;">
-            No prescription ever leaves our system without a licensed clinician
-            on the signature line. That isn't a limitation — it's the product.
+            Nothing leaves the system without a clinician on the signature
+            line. The guardrails are the product.
           </p>
         </div>
       </div>
     </div>
 
     <div class="slide__chrome-bottom">
-      <span>07 / 12 — CLINICAL INTEGRITY</span>
-      <span>SAFETY ENVELOPE · NPI · SIGNED</span>
+      <span>07 / 12 — SAFETY ENVELOPE</span>
+      <span>HALT · ESCALATE · SIGN · AUDIT</span>
     </div>
   </section>
 
   <!-- =================== SLIDE 8 — DASHBOARD =================== -->
   <section class="slide" id="s08">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;CHAPTER SEVEN</span>
-      <span>THE INTERFACE</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;07 · INTERFACE</span>
+      <span>PATIENT DASHBOARD</span>
     </div>
 
     <div class="slide__body">
       <div class="grid-12" style="align-items: end;">
         <div style="grid-column: 1 / span 7;">
-          <div class="eyebrow"><span class="bar"></span>The Agency Dashboard</div>
+          <div class="eyebrow"><span class="bar"></span>The Patient Dashboard</div>
           <h2 class="headline" style="margin-top: 22px;">
             One surface,<br />
-            <em>every approval.</em>
+            every approval, live.
           </h2>
         </div>
         <div style="grid-column: 9 / span 4;">
           <p class="body-sm">
-            Deployed on Vercel, the patient-facing Agency dashboard converts a
-            tangled insurer process into a single, legible feed — with
-            real-time status, plain-language explanations, and one-tap action.
+            Deployed on Vercel, the patient-facing dashboard turns an opaque
+            insurer process into a single legible feed: real-time approval
+            progress, coverage terms in plain English, and upfront cost.
           </p>
         </div>
       </div>
@@ -1624,31 +1628,31 @@
 
         <ul class="feat-list">
           <li>
-            <div class="k">01 — Deploy</div>
+            <div class="k">01 — Track</div>
+            <div class="v">
+              Live approval progress.
+              <small>Every stage of the 10-step pipeline visible to the patient in real time.</small>
+            </div>
+          </li>
+          <li>
+            <div class="k">02 — Translate</div>
+            <div class="v">
+              Coverage in plain English.
+              <small>Insurer jargon converted to language the patient can act on, at the point of decision.</small>
+            </div>
+          </li>
+          <li>
+            <div class="k">03 — Cost</div>
+            <div class="v">
+              Upfront patient responsibility.
+              <small>Real cost shown before treatment — not in a surprise bill six weeks later.</small>
+            </div>
+          </li>
+          <li>
+            <div class="k">04 — Deploy</div>
             <div class="v">
               Shipped on Vercel.
               <small>Edge-rendered, region-aware, zero-downtime previews on every PR.</small>
-            </div>
-          </li>
-          <li>
-            <div class="k">02 — Track</div>
-            <div class="v">
-              Live progress per encounter.
-              <small>Every stage of the 10-step pipeline visible to patient and provider in real time.</small>
-            </div>
-          </li>
-          <li>
-            <div class="k">03 — Translate</div>
-            <div class="v">
-              Plain-language terms.
-              <small>Policy jargon converted to readable language at the point of decision.</small>
-            </div>
-          </li>
-          <li>
-            <div class="k">04 — Act</div>
-            <div class="v">
-              One-tap escalation.
-              <small>Appeal, message clinician, or download a portable copy — all from a single surface.</small>
             </div>
           </li>
         </ul>
@@ -1664,24 +1668,23 @@
   <!-- =================== SLIDE 9 — IMPACT =================== -->
   <section class="slide" id="s09">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;CHAPTER EIGHT</span>
-      <span>THE IMPACT</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;08 · IMPACT</span>
+      <span>14D → 5M · −95% ADMIN</span>
     </div>
 
     <div class="slide__body">
       <div class="grid-12" style="align-items: end;">
         <div style="grid-column: 1 / span 7;">
-          <div class="eyebrow"><span class="bar"></span>Scaling to Psychiatric Care</div>
+          <div class="eyebrow"><span class="bar"></span>The Impact — Psychiatric Care</div>
           <h2 class="headline" style="margin-top: 22px;">
-            Two orders of magnitude<br />
-            <em>of patient time, returned.</em>
+            Days, returned to patients.<br />
+            Hours, returned to clinicians.
           </h2>
         </div>
         <div style="grid-column: 9 / span 4;">
           <p class="body-sm">
             Measured against control encounters from a partnered psychiatric
-            network — same drugs, same payers, same diagnoses. The pipeline is
-            faster, leaner, and patient-controlled end to end.
+            network — same medications, same payors, same diagnoses.
           </p>
         </div>
       </div>
@@ -1691,33 +1694,33 @@
           <div class="lbl">01 — Turnaround</div>
           <div class="figure">
             5<span class="unit">min</span>
-            <span class="from">— from 14 days under the human loop.</span>
+            <span class="from">— down from 7–14 days.</span>
           </div>
           <div class="note">
-            Median time from intake submission to a definitive payer response,
-            measured across psychiatric medications.
+            Median time from consult to a definitive payor response. A
+            two-week wait collapses into a real-time transaction.
           </div>
         </div>
         <div class="impact-row">
-          <div class="lbl">02 — Admin Reduction</div>
+          <div class="lbl">02 — Admin Labor</div>
           <div class="figure">
-            90<span class="unit">%</span>
-            <span class="from">— clinician minutes per encounter, removed.</span>
+            95<span class="unit">%</span>
+            <span class="from">— of clinician admin work, removed.</span>
           </div>
           <div class="note">
-            We give clinicians their week back. Sign-off becomes a decision,
-            not a data-entry shift.
+            Clinicians get their day back. Sign-off is a 30-second
+            decision, not a data-entry shift.
           </div>
         </div>
         <div class="impact-row">
           <div class="lbl">03 — Patient Agency</div>
           <div class="figure">
             100<span class="unit">%</span>
-            <span class="from">— of encounters visible to the patient, in real time.</span>
+            <span class="from">— of encounters live, visible, patient-owned.</span>
           </div>
           <div class="note">
-            Status, cost, and clinical reasoning — all owned by the patient
-            from the first event onward.
+            Status, cost, and reasoning surfaced to the patient from the
+            first event onward.
           </div>
         </div>
       </div>
@@ -1725,15 +1728,15 @@
 
     <div class="slide__chrome-bottom">
       <span>09 / 12 — IMPACT</span>
-      <span>14D → 5M · −90% ADMIN · 100% AGENCY</span>
+      <span>14D → 5M · −95% ADMIN · 100% AGENCY</span>
     </div>
   </section>
 
   <!-- =================== SLIDE 10 — STACK =================== -->
   <section class="slide" id="s10">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;CHAPTER NINE</span>
-      <span>THE STACK</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;09 · STACK</span>
+      <span>VERCEL · xAI · INNGEST</span>
     </div>
 
     <div class="slide__body">
@@ -1741,50 +1744,51 @@
         <div style="grid-column: 1 / span 7;">
           <div class="eyebrow"><span class="bar"></span>Built for Production</div>
           <h2 class="headline" style="margin-top: 22px;">
-            Three platforms.<br />
-            <em>One pipeline.</em>
+            Infinite scale.<br />
+            Flat operational cost.
           </h2>
         </div>
         <div style="grid-column: 9 / span 4;">
           <p class="body-sm">
-            Every layer chosen for one reason: in healthcare, observability and
-            replay are non-negotiable. The stack is the audit trail.
+            Vercel handles the patient-facing surface. Inngest orchestrates
+            the background pipelines. xAI does the reasoning. The system
+            scales horizontally while the ops cost stays flat.
           </p>
         </div>
       </div>
 
       <div class="stack-grid">
         <div class="stack-cell">
-          <div class="role">01 — Interface Layer</div>
+          <div class="role">01 — Interface</div>
           <div class="vendor">Vercel</div>
           <div class="badges">
             <span>Next.js</span><span>Edge</span><span>Preview Deploys</span>
           </div>
           <div class="copy">
-            Hosts the Agency dashboard, the clinician console, and the public
-            API. Edge-rendered, region-aware, and zero-downtime by default.
+            Hosts the patient dashboard, the clinician console, and the public
+            API. Edge-rendered, region-aware, zero-downtime by default.
           </div>
         </div>
         <div class="stack-cell">
-          <div class="role">02 — Reasoning Layer</div>
+          <div class="role">02 — Reasoning</div>
           <div class="vendor">xAI</div>
           <div class="badges">
             <span>Grok</span><span>Structured Output</span><span>Trace</span>
           </div>
           <div class="copy">
-            Parses unstructured payer policy into typed criteria trees and
-            generates clinical justifications. Every call traced and replayable.
+            Extracts ICD-10 codes from consults, parses payor policy into typed
+            criteria, and drafts the justification. Every call traced and replayable.
           </div>
         </div>
         <div class="stack-cell">
-          <div class="role">03 — Orchestration Layer</div>
+          <div class="role">03 — Orchestration</div>
           <div class="vendor">Inngest</div>
           <div class="badges">
             <span>Workflows</span><span>Retries</span><span>Webhooks</span>
           </div>
           <div class="copy">
-            Coordinates the 10-step pipeline. Idempotent steps, automatic
-            retries, and durable execution — the spine of the system.
+            Runs the 10-step background pipeline. Idempotent steps, automatic
+            retries, durable execution — and the reason ops cost stays flat.
           </div>
         </div>
       </div>
@@ -1799,8 +1803,8 @@
   <!-- =================== SLIDE 11 — BEYOND =================== -->
   <section class="slide" id="s11">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;CHAPTER TEN</span>
-      <span>THE HORIZON</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;10 · HORIZON</span>
+      <span>BEYOND PRIOR-AUTH</span>
     </div>
 
     <div class="slide__body">
@@ -1808,16 +1812,16 @@
         <div style="grid-column: 1 / span 7;">
           <div class="eyebrow"><span class="bar"></span>Beyond Prior-Auth</div>
           <h2 class="headline" style="margin-top: 22px;">
-            Prior-auth is<br />
-            <em>the wedge</em> — not the<br />
-            destination.
+            Prior-auth is the wedge.<br />
+            Autonomous care ops<br />
+            is the platform.
           </h2>
         </div>
         <div style="grid-column: 9 / span 4;">
           <p class="body-sm">
             Once the clinical loop is tokenized, every adjacent workflow
-            becomes a function of the same engine. Same data, same gates, new
-            verticals.
+            becomes a function of the same engine — same data, same gates,
+            new verticals.
           </p>
         </div>
       </div>
@@ -1829,8 +1833,9 @@
             <div>
               <div class="nm">Psychiatric Medication Renewals</div>
               <div class="desc">
-                Continuous-care patients re-authorize meds in a single tap; no
-                annual fax marathon. <strong style="color: var(--ink); font-weight: 500;">Live in 2026.</strong>
+                Continuous-care patients re-authorize meds in a single tap —
+                no annual fax marathon.
+                <strong style="color: var(--ink); font-weight: 500;">Live in 2026.</strong>
               </div>
             </div>
           </li>
@@ -1847,10 +1852,10 @@
           <li>
             <i class="fa-solid fa-arrow-right-long"></i>
             <div>
-              <div class="nm">Appeals as a Service</div>
+              <div class="nm">Appeals, Automated</div>
               <div class="desc">
-                Automatically generate clinically-grounded appeals on denial —
-                with the audit trail and citation chain pre-built.
+                Clinically-grounded appeals generated on denial — with the
+                audit trail and citation chain pre-built.
               </div>
             </div>
           </li>
@@ -1859,7 +1864,7 @@
             <div>
               <div class="nm">Cross-Specialty Expansion</div>
               <div class="desc">
-                Endocrinology, oncology, and chronic care — every domain with
+                Endocrinology, oncology, chronic care — every specialty with
                 expensive paperwork is a candidate.
               </div>
             </div>
@@ -1867,11 +1872,11 @@
         </ul>
 
         <div>
-          <h3 class="display" style="font-size: clamp(80px, 9vw, 168px);">
-            ∞<br />
-            <em style="font-size: 0.18em; letter-spacing: 0.04em;">
-              every workflow with a fax machine.
-            </em>
+          <h3 class="display" style="font-size: clamp(72px, 8vw, 144px); line-height: 0.95;">
+            Same<br />
+            engine.<br />
+            New<br />
+            verticals.
           </h3>
         </div>
       </div>
@@ -1893,25 +1898,27 @@
     <div class="slide__body">
       <div class="close-wrap">
         <div class="close-top">
-          <div class="eyebrow"><span class="bar"></span>Try it now</div>
-          <h2 class="display" style="font-size: clamp(64px, 11vw, 200px);">
-            Patients<br />
-            deserve<br />
-            <em>agency.</em>
+          <div class="eyebrow"><span class="bar"></span>The Close</div>
+          <h2 class="display" style="font-size: clamp(56px, 9.5vw, 168px); line-height: 0.95;">
+            Free clinicians.<br />
+            Empower patients.<br />
+            Scale care ops.
           </h2>
-          <p class="subhead" style="max-width: 50ch;">
-            We built the engine. The next click is yours.
+          <p class="subhead" style="max-width: 56ch;">
+            We're freeing clinicians from paperwork, handing power back to the
+            patient, and unlocking the scalable future of autonomous care
+            operations.
           </p>
           <div class="signature">— Legion Health, 2026</div>
         </div>
 
         <div class="close-url">
           <div class="u">
-            <span class="arrow">→</span>agency.legion.health
+            <span class="arrow">→</span>legion.health
           </div>
           <div class="meta">
-            <div>Made with Fraunces · Inter · JetBrains Mono</div>
-            <div style="margin-top: 6px;">Vercel · xAI · Inngest</div>
+            <div>VERCEL · xAI · INNGEST</div>
+            <div style="margin-top: 6px;">FRAUNCES · INTER · JETBRAINS MONO</div>
           </div>
         </div>
       </div>
