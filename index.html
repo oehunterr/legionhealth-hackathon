@@ -22,21 +22,23 @@
 <style>
   /* ---------- TOKENS ---------- */
   :root {
-    --bg: #030712;
-    --bg-elev: #080d0a;
-    --ink: #f9fafb;
-    --ink-dim: #d1d5db;
-    --muted: #9ca3af;
-    --muted-2: #6b7280;
-    --line: rgba(249, 250, 251, 0.12);
-    --line-strong: rgba(249, 250, 251, 0.22);
-    --accent: #f9fafb;
+    /* Tonal shift: near-black → deep, desaturated dark green. */
+    --bg: #0c1f17;
+    --bg-elev: #102a1e;
+    --ink: #f4f7f3;
+    --ink-dim: #c9d3cc;
+    --muted: #97a59c;
+    --muted-2: #6a7a70;
+    --line: rgba(244, 247, 243, 0.12);
+    --line-strong: rgba(244, 247, 243, 0.22);
+    --accent: #f4f7f3;
     --serif: "Fraunces", "Playfair Display", Georgia, serif;
     --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
 
-    --slide-h-pad: clamp(32px, 5vw, 96px);
-    --slide-v-pad: clamp(40px, 5vw, 80px);
+    /* Spacing — opened up significantly. */
+    --slide-h-pad: clamp(48px, 7vw, 144px);
+    --slide-v-pad: clamp(80px, 9vw, 160px);
   }
 
   /* ---------- RESET ---------- */
@@ -101,10 +103,10 @@
     color: var(--muted-2);
   }
   .slide__chrome-top {
-    top: 28px;
+    top: 40px;
   }
   .slide__chrome-bottom {
-    bottom: 28px;
+    bottom: 40px;
   }
   .slide__chrome-top::before,
   .slide__chrome-top::after,
@@ -178,7 +180,7 @@
     font-style: italic;
     font-size: clamp(18px, 1.6vw, 24px);
     color: var(--muted);
-    line-height: 1.4;
+    line-height: 1.55;
     letter-spacing: -0.01em;
   }
 
@@ -187,7 +189,7 @@
     font-weight: 400;
     font-size: clamp(15px, 1.15vw, 18px);
     color: var(--ink-dim);
-    line-height: 1.55;
+    line-height: 1.7;
     max-width: 56ch;
   }
 
@@ -195,7 +197,7 @@
     font-family: var(--sans);
     font-size: 14px;
     color: var(--muted);
-    line-height: 1.6;
+    line-height: 1.75;
   }
 
   .mono {
@@ -210,7 +212,7 @@
   .grid-12 {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
-    gap: 32px;
+    gap: 56px;
     width: 100%;
   }
 
@@ -219,22 +221,22 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 60px 0 60px;
+    padding: 112px 0 112px;
   }
 
   /* ---------- SLIDE 1 — THE VISION ---------- */
   #s01 .title-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 48px;
+    gap: 72px;
     align-items: end;
   }
   #s01 .stack-badges {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 36px;
-    padding-top: 32px;
+    gap: 16px;
+    margin-top: 64px;
+    padding-top: 48px;
     border-top: 1px solid var(--line);
   }
   #s01 .stack-badges .badge {
@@ -244,17 +246,17 @@
     letter-spacing: 0.2em;
     text-transform: uppercase;
     border: 1px solid var(--line-strong);
-    padding: 8px 14px;
+    padding: 14px 20px;
   }
 
   /* ---------- SLIDE 2 — THE PROBLEM ---------- */
   #s02 .metric-spotlight {
     display: grid;
     grid-template-columns: auto 1fr;
-    gap: 56px;
+    gap: 80px;
     align-items: end;
-    margin-top: 64px;
-    padding-top: 48px;
+    margin-top: 112px;
+    padding-top: 72px;
     border-top: 1px solid var(--line);
   }
   #s02 .metric-spotlight .figure {
@@ -272,28 +274,28 @@
     letter-spacing: 0.22em;
     text-transform: uppercase;
     max-width: 28ch;
-    line-height: 1.55;
-    padding-bottom: 22px;
+    line-height: 1.7;
+    padding-bottom: 28px;
   }
 
   /* ---------- SLIDE 3 — MOAT & SAFETY (3-STEP FLOW) ---------- */
   #s03 .pipeline {
     display: grid;
     grid-template-columns: 1fr;
-    margin-top: 48px;
+    margin-top: 96px;
     border-top: 1px solid var(--line);
   }
   #s03 .step {
     display: grid;
-    grid-template-columns: 70px 1.2fr 2fr 160px;
-    gap: 32px;
-    padding: 22px 0;
+    grid-template-columns: 70px 1.2fr 2fr 180px;
+    gap: 48px;
+    padding: 44px 0;
     border-bottom: 1px solid var(--line);
     align-items: baseline;
     transition: background-color 200ms ease;
   }
   #s03 .step:hover {
-    background-color: rgba(249, 250, 251, 0.015);
+    background-color: rgba(244, 247, 243, 0.02);
   }
   #s03 .step .num {
     font-family: var(--mono);
@@ -312,7 +314,7 @@
     font-family: var(--sans);
     color: var(--muted);
     font-size: 14px;
-    line-height: 1.55;
+    line-height: 1.75;
     max-width: 60ch;
   }
   #s03 .step .stack {
@@ -327,12 +329,12 @@
 
   /* ---------- SLIDES 4 + 5 — URL CALLOUT (shared) ---------- */
   .url-callout {
-    margin-top: 56px;
+    margin-top: 112px;
     border-top: 1px solid var(--line);
-    padding-top: 36px;
+    padding-top: 64px;
     display: grid;
     grid-template-columns: 1fr auto;
-    gap: 32px;
+    gap: 56px;
     align-items: end;
   }
   .url-callout .url {
@@ -431,9 +433,15 @@
 
   /* ---------- RESPONSIVE ---------- */
   @media (max-width: 1100px) {
+    .grid-12 {
+      gap: 40px;
+    }
+    .slide__body {
+      padding: 80px 0 80px;
+    }
     #s02 .metric-spotlight {
       grid-template-columns: 1fr;
-      gap: 24px;
+      gap: 40px;
       align-items: start;
     }
     #s02 .metric-spotlight .label {
@@ -441,7 +449,7 @@
     }
     .url-callout {
       grid-template-columns: 1fr;
-      gap: 18px;
+      gap: 32px;
     }
     .url-callout .meta {
       text-align: left;
@@ -452,7 +460,8 @@
         "num name"
         "num desc"
         "num stack";
-      gap: 8px;
+      gap: 12px;
+      padding: 36px 0;
     }
     #s03 .step .num {
       grid-area: num;
@@ -466,14 +475,17 @@
     #s03 .step .stack {
       grid-area: stack;
       text-align: left;
-      margin-top: 6px;
+      margin-top: 12px;
     }
   }
 
   @media (max-width: 640px) {
     :root {
-      --slide-h-pad: 24px;
-      --slide-v-pad: 80px;
+      --slide-h-pad: 28px;
+      --slide-v-pad: 112px;
+    }
+    .slide__body {
+      padding: 64px 0 64px;
     }
     .slide__chrome-top,
     .slide__chrome-bottom {
@@ -534,13 +546,13 @@
       <div class="title-grid">
         <div>
           <div class="eyebrow"><span class="bar"></span>The Vision</div>
-          <h1 class="display" style="margin-top: 28px;">
+          <h1 class="display" style="margin-top: 44px;">
             Autonomous Care<br />
             Operations.<br />
             Built for Patient<br />
             Agency.
           </h1>
-          <p class="subhead" style="margin-top: 36px; max-width: 62ch;">
+          <p class="subhead" style="margin-top: 56px; max-width: 62ch;">
             We keep the patient at the center of their own care — in real
             time. Background operations run autonomously; the patient always
             sees what's happening.
@@ -572,7 +584,7 @@
       <div class="grid-12" style="align-items: end;">
         <div style="grid-column: 1 / span 7;">
           <div class="eyebrow"><span class="bar"></span>The Problem</div>
-          <h2 class="headline" style="margin-top: 22px;">
+          <h2 class="headline" style="margin-top: 40px;">
             The Patient Communication<br />
             Bottleneck.
           </h2>
@@ -613,7 +625,7 @@
       <div class="grid-12" style="align-items: end;">
         <div style="grid-column: 1 / span 7;">
           <div class="eyebrow"><span class="bar"></span>The Moat &amp; Safety</div>
-          <h2 class="headline" style="margin-top: 22px;">
+          <h2 class="headline" style="margin-top: 40px;">
             Programmatic Speed.<br />
             Human Validation.
           </h2>
@@ -627,7 +639,7 @@
             appears, automation halts and routes to an NPI-validated
             clinician for sign-off.
           </p>
-          <p class="body-sm" style="margin-top: 16px; color: var(--ink);">
+          <p class="body-sm" style="margin-top: 28px; color: var(--ink);">
             Speed for the patient, safety for the system.
           </p>
         </div>
@@ -672,7 +684,7 @@
       <div class="grid-12" style="align-items: end;">
         <div style="grid-column: 1 / span 7;">
           <div class="eyebrow"><span class="bar"></span>The Demo</div>
-          <h2 class="headline" style="margin-top: 22px;">
+          <h2 class="headline" style="margin-top: 40px;">
             This is live<br />
             right now.
           </h2>
@@ -714,7 +726,7 @@
       <div class="grid-12" style="align-items: end;">
         <div style="grid-column: 1 / span 7;">
           <div class="eyebrow"><span class="bar"></span>The Close</div>
-          <h2 class="display" style="margin-top: 22px; font-size: clamp(56px, 9.5vw, 168px); line-height: 0.95;">
+          <h2 class="display" style="margin-top: 40px; font-size: clamp(56px, 9.5vw, 168px); line-height: 0.95;">
             Scaling Care,<br />
             Securing Trust.
           </h2>
