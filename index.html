@@ -222,53 +222,19 @@
     padding: 60px 0 60px;
   }
 
-  /* ---------- SLIDE 1 — TITLE ---------- */
-  #s01 .title-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 56px;
-    align-items: end;
-  }
-  #s01 .title-meta {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 32px;
-    border-top: 1px solid var(--line);
-    padding-top: 28px;
-  }
-  #s01 .title-meta__item .k {
-    font-family: var(--mono);
-    font-size: 10.5px;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--muted-2);
-    margin-bottom: 8px;
-  }
-  #s01 .title-meta__item .v {
-    font-family: var(--sans);
-    font-size: 15px;
-    color: var(--ink);
-    font-weight: 500;
-  }
-  #s01 .display .ampersand {
-    font-style: italic;
-    font-weight: 400;
-    color: var(--muted);
-  }
-
-  /* ---------- SLIDE 2 — PRISON ---------- */
-  #s02 .twocol {
+  /* ---------- SECTION 1 — PROBLEM ---------- */
+  #s01 .twocol {
     display: grid;
     grid-template-columns: 1.1fr 1fr;
     gap: 80px;
     align-items: start;
   }
-  #s02 .stat-stack {
+  #s01 .stat-stack {
     display: grid;
     grid-template-columns: 1fr;
     border-top: 1px solid var(--line);
   }
-  #s02 .stat-row {
+  #s01 .stat-row {
     display: grid;
     grid-template-columns: 90px 1fr;
     align-items: baseline;
@@ -276,20 +242,20 @@
     border-bottom: 1px solid var(--line);
     gap: 24px;
   }
-  #s02 .stat-row .idx {
+  #s01 .stat-row .idx {
     font-family: var(--mono);
     font-size: 11px;
     color: var(--muted-2);
     letter-spacing: 0.2em;
   }
-  #s02 .stat-row .big {
+  #s01 .stat-row .big {
     font-family: var(--serif);
     font-weight: 800;
     font-size: clamp(38px, 4.5vw, 64px);
     line-height: 1;
     letter-spacing: -0.025em;
   }
-  #s02 .stat-row .label {
+  #s01 .stat-row .label {
     font-family: var(--sans);
     font-size: 14px;
     color: var(--muted);
@@ -298,117 +264,14 @@
     line-height: 1.5;
   }
 
-  /* ---------- SLIDE 3 — AGENCY ---------- */
-  #s03 .three-col {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0;
-    margin-top: 56px;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-  }
-  #s03 .agency-cell {
-    padding: 48px 36px 56px;
-    border-right: 1px solid var(--line);
-    display: flex;
-    flex-direction: column;
-    gap: 22px;
-  }
-  #s03 .agency-cell:last-child {
-    border-right: none;
-  }
-  #s03 .agency-cell .num {
-    font-family: var(--mono);
-    font-size: 11px;
-    color: var(--muted-2);
-    letter-spacing: 0.2em;
-  }
-  #s03 .agency-cell .title {
-    font-family: var(--serif);
-    font-weight: 700;
-    font-size: 32px;
-    line-height: 1.05;
-    letter-spacing: -0.02em;
-  }
-  #s03 .agency-cell .copy {
-    font-size: 14px;
-    color: var(--muted);
-    line-height: 1.6;
-  }
-  #s03 .agency-cell .ic {
-    font-size: 18px;
-    color: var(--ink);
-  }
-
-  /* ---------- SLIDE 4 — HUMANS TO TOKENS ---------- */
-  #s04 .ht-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0;
-    align-items: stretch;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    margin-top: 56px;
-  }
-  #s04 .ht-side {
-    padding: 56px 48px;
-    border-right: 1px solid var(--line);
-  }
-  #s04 .ht-side:last-child {
-    border-right: none;
-  }
-  #s04 .ht-side .tag {
-    font-family: var(--mono);
-    font-size: 11px;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--muted-2);
-    margin-bottom: 28px;
-  }
-  #s04 .ht-side .ht-head {
-    font-family: var(--serif);
-    font-weight: 800;
-    font-size: clamp(34px, 3.2vw, 48px);
-    line-height: 1.02;
-    letter-spacing: -0.025em;
-    margin-bottom: 20px;
-  }
-  #s04 .ht-side ul {
-    list-style: none;
-    padding: 0;
-    margin-top: 24px;
-  }
-  #s04 .ht-side ul li {
-    font-size: 14.5px;
-    color: var(--ink-dim);
-    padding: 14px 0;
-    border-top: 1px solid var(--line);
-    display: grid;
-    grid-template-columns: 28px 1fr;
-    gap: 12px;
-    align-items: baseline;
-  }
-  #s04 .ht-side ul li:last-child {
-    border-bottom: 1px solid var(--line);
-  }
-  #s04 .ht-side ul li .idx {
-    font-family: var(--mono);
-    color: var(--muted-2);
-    font-size: 11px;
-    letter-spacing: 0.15em;
-  }
-  #s04 .ht-side.right {
-    background: linear-gradient(180deg, rgba(249, 250, 251, 0.02), transparent);
-  }
-
-  /* ---------- SLIDE 5 — 10 STEP PIPELINE ---------- */
-  #s05 .pipeline {
+  /* ---------- SECTION 2 — SOLUTION (PIPELINE) ---------- */
+  #s02 .pipeline {
     display: grid;
     grid-template-columns: 1fr;
     margin-top: 48px;
     border-top: 1px solid var(--line);
   }
-  #s05 .step {
+  #s02 .step {
     display: grid;
     grid-template-columns: 70px 1.2fr 2fr 160px;
     gap: 32px;
@@ -417,30 +280,30 @@
     align-items: baseline;
     transition: background-color 200ms ease;
   }
-  #s05 .step:hover {
+  #s02 .step:hover {
     background-color: rgba(249, 250, 251, 0.015);
   }
-  #s05 .step .num {
+  #s02 .step .num {
     font-family: var(--mono);
     color: var(--muted-2);
     font-size: 11px;
     letter-spacing: 0.18em;
   }
-  #s05 .step .name {
+  #s02 .step .name {
     font-family: var(--serif);
     font-weight: 700;
     font-size: clamp(20px, 1.6vw, 26px);
     letter-spacing: -0.015em;
     line-height: 1.1;
   }
-  #s05 .step .desc {
+  #s02 .step .desc {
     font-family: var(--sans);
     color: var(--muted);
     font-size: 14px;
     line-height: 1.55;
     max-width: 60ch;
   }
-  #s05 .step .stack {
+  #s02 .step .stack {
     font-family: var(--mono);
     font-size: 10.5px;
     color: var(--ink);
@@ -450,82 +313,20 @@
     opacity: 0.85;
   }
 
-  /* ---------- SLIDE 6 — SCRAPER ---------- */
-  #s06 .scrape-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.05fr;
-    gap: 80px;
-    align-items: start;
-    margin-top: 56px;
-  }
-  #s06 .code-block {
-    border: 1px solid var(--line);
-    padding: 28px 28px 24px;
-    font-family: var(--mono);
-    font-size: 12.5px;
-    color: var(--ink-dim);
-    line-height: 1.7;
-    background: linear-gradient(180deg, rgba(249, 250, 251, 0.015), transparent);
-    position: relative;
-  }
-  #s06 .code-block::before {
-    content: "vector_intel.ts";
-    position: absolute;
-    top: -10px;
-    left: 18px;
-    background: var(--bg);
-    padding: 0 10px;
-    font-family: var(--mono);
-    font-size: 10.5px;
-    letter-spacing: 0.2em;
-    color: var(--muted-2);
-    text-transform: uppercase;
-  }
-  #s06 .code-block .k {
-    color: var(--muted);
-  }
-  #s06 .code-block .s {
-    color: var(--ink);
-  }
-  #s06 .code-block .c {
-    color: var(--muted-2);
-  }
-  #s06 .feature-list {
-    margin-top: 24px;
-    list-style: none;
-  }
-  #s06 .feature-list li {
-    padding: 18px 0;
-    border-top: 1px solid var(--line);
-    display: grid;
-    grid-template-columns: 24px 1fr;
-    gap: 14px;
-    align-items: baseline;
-    font-size: 14.5px;
-    color: var(--ink-dim);
-  }
-  #s06 .feature-list li:last-child {
-    border-bottom: 1px solid var(--line);
-  }
-  #s06 .feature-list li i {
-    color: var(--ink);
-    font-size: 12px;
-  }
-
-  /* ---------- SLIDE 7 — DOCTORS IN THE LOOP ---------- */
-  #s07 .loop-grid {
+  /* ---------- SECTION 3 — MOAT & SAFETY ---------- */
+  #s03 .loop-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 80px;
     margin-top: 56px;
     align-items: start;
   }
-  #s07 .envelope {
+  #s03 .envelope {
     border: 1px solid var(--line);
     padding: 36px;
     position: relative;
   }
-  #s07 .envelope::after {
+  #s03 .envelope::after {
     content: "SAFETY ENVELOPE";
     position: absolute;
     top: -10px;
@@ -537,11 +338,11 @@
     letter-spacing: 0.22em;
     color: var(--muted-2);
   }
-  #s07 .gate-list {
+  #s03 .gate-list {
     list-style: none;
     margin-top: 8px;
   }
-  #s07 .gate-list li {
+  #s03 .gate-list li {
     display: grid;
     grid-template-columns: 36px 1fr auto;
     gap: 18px;
@@ -549,10 +350,10 @@
     padding: 18px 0;
     border-bottom: 1px solid var(--line);
   }
-  #s07 .gate-list li:last-child {
+  #s03 .gate-list li:last-child {
     border-bottom: none;
   }
-  #s07 .gate-list .ic {
+  #s03 .gate-list .ic {
     width: 32px;
     height: 32px;
     border: 1px solid var(--line-strong);
@@ -562,13 +363,13 @@
     color: var(--ink);
     font-size: 11px;
   }
-  #s07 .gate-list .nm {
+  #s03 .gate-list .nm {
     font-family: var(--serif);
     font-weight: 700;
     font-size: 18px;
     letter-spacing: -0.01em;
   }
-  #s07 .gate-list .st {
+  #s03 .gate-list .st {
     font-family: var(--mono);
     font-size: 10.5px;
     color: var(--ink);
@@ -576,317 +377,35 @@
     text-transform: uppercase;
   }
 
-  /* ---------- SLIDE 8 — DASHBOARD ---------- */
-  #s08 .dash-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.1fr;
-    gap: 80px;
-    margin-top: 48px;
-    align-items: start;
-  }
-  #s08 .ui-mock {
-    border: 1px solid var(--line);
-    padding: 0;
-    overflow: hidden;
-    background: linear-gradient(180deg, rgba(249, 250, 251, 0.02), transparent);
-  }
-  #s08 .ui-mock__bar {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding: 12px 16px;
-    border-bottom: 1px solid var(--line);
-    font-family: var(--mono);
-    font-size: 11px;
-    color: var(--muted-2);
-    letter-spacing: 0.12em;
-  }
-  #s08 .ui-mock__bar .dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 999px;
-    background: var(--line-strong);
-  }
-  #s08 .ui-mock__bar .url {
-    margin-left: 12px;
-    text-transform: lowercase;
-    letter-spacing: 0.05em;
-  }
-  #s08 .ui-mock__body {
-    padding: 28px;
-  }
-  #s08 .ui-mock__row {
-    display: grid;
-    grid-template-columns: 1fr auto auto;
-    gap: 18px;
-    padding: 16px 0;
-    border-bottom: 1px solid var(--line);
-    align-items: center;
-  }
-  #s08 .ui-mock__row:last-child {
-    border-bottom: none;
-  }
-  #s08 .ui-mock__row .pname {
-    font-family: var(--serif);
-    font-weight: 700;
-    font-size: 17px;
-    letter-spacing: -0.01em;
-  }
-  #s08 .ui-mock__row .meta {
-    font-family: var(--mono);
-    font-size: 10.5px;
-    color: var(--muted-2);
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-  }
-  #s08 .badge {
-    font-family: var(--mono);
-    font-size: 10px;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    padding: 5px 10px;
-    border: 1px solid var(--line-strong);
-    color: var(--ink);
-  }
-  #s08 .badge.live {
-    border-color: var(--ink);
-  }
-  #s08 .feat-list {
-    list-style: none;
-    margin-top: 24px;
-    border-top: 1px solid var(--line);
-  }
-  #s08 .feat-list li {
-    display: grid;
-    grid-template-columns: 110px 1fr;
-    gap: 28px;
-    padding: 22px 0;
-    border-bottom: 1px solid var(--line);
-    align-items: baseline;
-  }
-  #s08 .feat-list .k {
-    font-family: var(--mono);
-    font-size: 11px;
-    color: var(--muted-2);
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-  }
-  #s08 .feat-list .v {
-    font-family: var(--serif);
-    font-weight: 700;
-    font-size: 22px;
-    letter-spacing: -0.015em;
-    line-height: 1.2;
-  }
-  #s08 .feat-list .v small {
-    display: block;
-    margin-top: 6px;
-    font-family: var(--sans);
-    font-weight: 400;
-    font-size: 14px;
-    color: var(--muted);
-    line-height: 1.5;
-  }
+  /* ---------- SECTION 4 — PLACEHOLDER ---------- */
+  /* Uses base typography only — no section-specific CSS yet.   */
+  /* Add when real Section 4 content is decided.                */
 
-  /* ---------- SLIDE 9 — IMPACT METRICS ---------- */
-  #s09 .impact-stack {
-    margin-top: 56px;
-    border-top: 1px solid var(--line);
-  }
-  #s09 .impact-row {
-    display: grid;
-    grid-template-columns: 1fr 1.4fr 1fr;
-    gap: 48px;
-    padding: 42px 0;
-    border-bottom: 1px solid var(--line);
-    align-items: end;
-  }
-  #s09 .impact-row .lbl {
+  /* ---------- PLACEHOLDER MARKER (re-used across sections) ---------- */
+  .placeholder {
+    display: inline-block;
     font-family: var(--mono);
-    font-size: 11px;
-    letter-spacing: 0.22em;
-    color: var(--muted-2);
-    text-transform: uppercase;
-  }
-  #s09 .impact-row .figure {
-    font-family: var(--serif);
-    font-weight: 800;
-    font-size: clamp(56px, 8vw, 132px);
-    line-height: 0.92;
-    letter-spacing: -0.04em;
-    color: var(--ink);
-  }
-  #s09 .impact-row .figure .unit {
-    font-size: 0.35em;
+    font-size: 0.85em;
     font-weight: 500;
-    font-style: italic;
-    color: var(--muted);
-    margin-left: 6px;
-    letter-spacing: -0.01em;
-  }
-  #s09 .impact-row .figure .from {
-    display: block;
-    font-family: var(--sans);
-    font-style: normal;
-    font-weight: 400;
-    font-size: 14px;
     letter-spacing: 0.04em;
-    color: var(--muted-2);
-    margin-top: 10px;
+    text-transform: none;
+    color: var(--bg);
+    background: #fde68a;
+    padding: 2px 8px;
+    border-radius: 2px;
   }
-  #s09 .impact-row .note {
-    font-family: var(--sans);
-    font-size: 14px;
-    color: var(--muted);
-    line-height: 1.6;
-    max-width: 32ch;
-  }
-
-  /* ---------- SLIDE 10 — STACK ---------- */
-  #s10 .stack-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0;
-    margin-top: 56px;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-  }
-  #s10 .stack-cell {
-    padding: 56px 40px;
-    border-right: 1px solid var(--line);
-    display: flex;
-    flex-direction: column;
-    gap: 22px;
-    min-height: 320px;
-  }
-  #s10 .stack-cell:last-child {
-    border-right: none;
-  }
-  #s10 .stack-cell .vendor {
-    font-family: var(--serif);
-    font-weight: 800;
-    font-size: 44px;
-    letter-spacing: -0.03em;
-    line-height: 1;
-  }
-  #s10 .stack-cell .role {
+  .placeholder--block {
+    display: block;
+    padding: 14px 16px;
+    border: 1px dashed #fde68a;
+    color: #fde68a;
+    background: rgba(253, 230, 138, 0.04);
+    border-radius: 2px;
     font-family: var(--mono);
-    font-size: 11px;
-    color: var(--muted-2);
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-  }
-  #s10 .stack-cell .copy {
-    font-family: var(--sans);
-    font-size: 14px;
-    color: var(--muted);
-    line-height: 1.6;
-    margin-top: auto;
-  }
-  #s10 .stack-cell .badges {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  #s10 .stack-cell .badges span {
-    font-family: var(--mono);
-    font-size: 10px;
-    color: var(--ink);
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    border: 1px solid var(--line-strong);
-    padding: 5px 9px;
-  }
-
-  /* ---------- SLIDE 11 — BEYOND ---------- */
-  #s11 .beyond {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 80px;
-    margin-top: 56px;
-    align-items: start;
-  }
-  #s11 .arrow-list {
-    list-style: none;
-    border-top: 1px solid var(--line);
-  }
-  #s11 .arrow-list li {
-    display: grid;
-    grid-template-columns: 24px 1fr;
-    gap: 20px;
-    padding: 22px 0;
-    border-bottom: 1px solid var(--line);
-    align-items: baseline;
-  }
-  #s11 .arrow-list li i {
-    color: var(--ink);
     font-size: 12px;
-  }
-  #s11 .arrow-list .nm {
-    font-family: var(--serif);
-    font-weight: 700;
-    font-size: 22px;
-    letter-spacing: -0.015em;
-    line-height: 1.15;
-  }
-  #s11 .arrow-list .desc {
-    font-family: var(--sans);
-    font-size: 14px;
-    color: var(--muted);
-    margin-top: 6px;
-    line-height: 1.55;
-    max-width: 50ch;
-  }
-
-  /* ---------- SLIDE 12 — CLOSING ---------- */
-  #s12 .close-wrap {
-    display: grid;
-    grid-template-rows: 1fr auto;
-    height: 100%;
-    flex: 1;
-  }
-  #s12 .close-top {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 32px;
-  }
-  #s12 .close-url {
-    border-top: 1px solid var(--line);
-    padding-top: 32px;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 28px;
-    align-items: end;
-  }
-  #s12 .close-url .u {
-    font-family: var(--serif);
-    font-weight: 800;
-    font-size: clamp(28px, 3.4vw, 56px);
-    letter-spacing: -0.025em;
-    line-height: 1;
-  }
-  #s12 .close-url .u .arrow {
-    font-style: italic;
-    font-weight: 500;
-    color: var(--muted);
-    margin-right: 14px;
-  }
-  #s12 .close-url .meta {
-    font-family: var(--mono);
-    font-size: 11px;
-    color: var(--muted-2);
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    text-align: right;
-  }
-  #s12 .signature {
-    font-family: var(--serif);
-    font-style: italic;
-    font-weight: 500;
-    color: var(--muted);
-    font-size: 20px;
-    margin-top: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-transform: none;
   }
 
   /* ---------- DECK NAV ---------- */
@@ -940,31 +459,12 @@
 
   /* ---------- RESPONSIVE ---------- */
   @media (max-width: 1100px) {
-    #s02 .twocol,
-    #s06 .scrape-grid,
-    #s07 .loop-grid,
-    #s08 .dash-grid,
-    #s11 .beyond {
+    #s01 .twocol,
+    #s03 .loop-grid {
       grid-template-columns: 1fr;
       gap: 48px;
     }
-    #s03 .three-col,
-    #s04 .ht-grid,
-    #s10 .stack-grid {
-      grid-template-columns: 1fr;
-    }
-    #s03 .agency-cell,
-    #s04 .ht-side,
-    #s10 .stack-cell {
-      border-right: none;
-      border-bottom: 1px solid var(--line);
-    }
-    #s03 .agency-cell:last-child,
-    #s04 .ht-side:last-child,
-    #s10 .stack-cell:last-child {
-      border-bottom: none;
-    }
-    #s05 .step {
+    #s02 .step {
       grid-template-columns: 50px 1fr;
       grid-template-areas:
         "num name"
@@ -972,26 +472,19 @@
         "num stack";
       gap: 8px;
     }
-    #s05 .step .num {
+    #s02 .step .num {
       grid-area: num;
     }
-    #s05 .step .name {
+    #s02 .step .name {
       grid-area: name;
     }
-    #s05 .step .desc {
+    #s02 .step .desc {
       grid-area: desc;
     }
-    #s05 .step .stack {
+    #s02 .step .stack {
       grid-area: stack;
       text-align: left;
       margin-top: 6px;
-    }
-    #s09 .impact-row {
-      grid-template-columns: 1fr;
-      gap: 16px;
-    }
-    #s01 .title-meta {
-      grid-template-columns: repeat(2, 1fr);
     }
   }
 
@@ -1025,22 +518,11 @@
   .slide.in-view .eyebrow,
   .slide.in-view .stat-row,
   .slide.in-view .step,
-  .slide.in-view .agency-cell,
-  .slide.in-view .ht-side,
-  .slide.in-view .stack-cell,
-  .slide.in-view .impact-row,
-  .slide.in-view .ui-mock,
-  .slide.in-view .envelope,
-  .slide.in-view .code-block,
-  .slide.in-view .feature-list,
-  .slide.in-view .feat-list,
-  .slide.in-view .arrow-list,
-  .slide.in-view .close-url {
+  .slide.in-view .envelope {
     animation: fadeUp 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
   }
   .slide .stat-row:nth-child(2) { animation-delay: 60ms; }
   .slide .stat-row:nth-child(3) { animation-delay: 120ms; }
-  .slide .stat-row:nth-child(4) { animation-delay: 180ms; }
   .slide .step { animation-delay: calc(var(--i, 0) * 40ms); }
 </style>
 </head>
@@ -1048,78 +530,19 @@
 <body>
 
 <!-- Side dot nav -->
-<nav class="deck-nav" aria-label="Slide navigation">
-  <a href="#s01" data-slide="1" title="Title"></a>
-  <a href="#s02" data-slide="2" title="The Administrative Prison"></a>
-  <a href="#s03" data-slide="3" title="Unlocking Patient Agency"></a>
-  <a href="#s04" data-slide="4" title="Humans to Tokens"></a>
-  <a href="#s05" data-slide="5" title="10-Step Pipeline"></a>
-  <a href="#s06" data-slide="6" title="Policy Scraper"></a>
-  <a href="#s07" data-slide="7" title="Doctors in the Loop"></a>
-  <a href="#s08" data-slide="8" title="Agency Dashboard"></a>
-  <a href="#s09" data-slide="9" title="Impact"></a>
-  <a href="#s10" data-slide="10" title="Built for Production"></a>
-  <a href="#s11" data-slide="11" title="Beyond Prior-Auth"></a>
-  <a href="#s12" data-slide="12" title="Closing"></a>
+<nav class="deck-nav" aria-label="Section navigation">
+  <a href="#s01" data-slide="1" title="The Problem"></a>
+  <a href="#s02" data-slide="2" title="The Solution"></a>
+  <a href="#s03" data-slide="3" title="Moat & Safety"></a>
+  <a href="#s04" data-slide="4" title="Section 4 — Placeholder"></a>
 </nav>
 
 <div class="ribbon">↓ SCROLL · ← → KEYS</div>
 
 <main class="deck">
 
-  <!-- =================== SLIDE 1 — TITLE =================== -->
+  <!-- =================== SECTION 1 — THE PROBLEM =================== -->
   <section class="slide" id="s01">
-    <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;LEGION / HEALTH</span>
-      <span>v.1.0 — JUNE 2026</span>
-    </div>
-
-    <div class="slide__body">
-      <div class="title-grid">
-        <div>
-          <div class="eyebrow"><span class="bar"></span>Autonomous care operations</div>
-          <h1 class="display" style="margin-top: 28px;">
-            Autonomous<br />
-            Prior-Auth<br />
-            Engine.
-          </h1>
-          <p class="subhead" style="margin-top: 36px; max-width: 60ch;">
-            Collapsing the 14-day prior-authorization nightmare into a
-            5-minute, real-time, doctor-supervised transaction.
-          </p>
-        </div>
-
-        <div class="title-meta">
-          <div class="title-meta__item">
-            <div class="k">By</div>
-            <div class="v">Legion Health</div>
-          </div>
-          <div class="title-meta__item">
-            <div class="k">Stack</div>
-            <div class="v">Vercel · xAI · Inngest</div>
-          </div>
-          <div class="title-meta__item">
-            <div class="k">Status</div>
-            <div class="v">Production · Live</div>
-          </div>
-          <div class="title-meta__item">
-            <div class="k">Focus</div>
-            <div class="v">Psychiatric care</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="slide__chrome-bottom">
-      <span>01 / 12 — TITLE</span>
-      <span class="chrome__cluster">
-        <span>FRAUNCES × INTER × JETBRAINS MONO</span>
-      </span>
-    </div>
-  </section>
-
-  <!-- =================== SLIDE 2 — PRISON =================== -->
-  <section class="slide" id="s02">
     <div class="slide__chrome-top">
       <span><span class="chrome__dot"></span>&nbsp;&nbsp;01 · PROBLEM</span>
       <span>THE ADMINISTRATIVE PRISON</span>
@@ -1128,18 +551,20 @@
     <div class="slide__body">
       <div class="twocol">
         <div>
-          <div class="eyebrow"><span class="bar"></span>The Administrative Prison</div>
+          <div class="eyebrow"><span class="bar"></span>The Problem</div>
           <h2 class="headline" style="margin-top: 22px;">
-            Millions of patients,<br />
-            stuck in a holding<br />
-            pattern — by their<br />
-            own insurance.
+            Patients wait.<br />
+            Insurers stall.<br />
+            Clinicians drown<br />
+            in paperwork.
           </h2>
           <p class="lede" style="margin-top: 32px;">
-            Prior authorization forces clinicians to print, manually check,
-            and fax clinical notes to insurers for every psychiatric
-            medication or procedure. Patients sit in the dark. Doctors lose
-            their day. The system runs on friction.
+            In the US, a patient prescribed a critical psychiatric medication
+            can wait 7–14 days to receive it — not because of the medicine,
+            but because of prior authorization. Their doctor prints and faxes
+            clinical notes to an insurer. The patient sits in the dark with
+            no status and no ETA. The cost arrives weeks later, never quoted
+            upfront.
           </p>
         </div>
 
@@ -1149,13 +574,23 @@
             <div>
               <div class="big">7–14 days</div>
               <div class="label">
-                Patients wait in complete darkness before learning whether
-                their care is covered.
+                Turnaround between request and decision — the patient waits
+                in complete darkness.
               </div>
             </div>
           </div>
           <div class="stat-row">
             <div class="idx">02</div>
+            <div>
+              <div class="big">$93B</div>
+              <div class="label">
+                Annual U.S. administrative spend tied to prior-auth and
+                insurance arbitration.
+              </div>
+            </div>
+          </div>
+          <div class="stat-row">
+            <div class="idx">03</div>
             <div>
               <div class="big">95%</div>
               <div class="label">
@@ -1164,167 +599,42 @@
               </div>
             </div>
           </div>
-          <div class="stat-row">
-            <div class="idx">03</div>
-            <div>
-              <div class="big">$0</div>
-              <div class="label">
-                Visibility into the actual cost of care, offered to the
-                patient before treatment begins.
-              </div>
-            </div>
-          </div>
-          <div class="stat-row">
-            <div class="idx">04</div>
-            <div>
-              <div class="big">0%</div>
-              <div class="label">
-                Patient agency — over status, cost, or clinical reasoning —
-                inside the current workflow.
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </div>
 
     <div class="slide__chrome-bottom">
-      <span>02 / 12 — PROBLEM</span>
-      <span>WAIT · LABOR · OPACITY · ZERO AGENCY</span>
+      <span>01 / 04 — PROBLEM</span>
+      <span>WAIT · COST · LABOR</span>
     </div>
   </section>
 
-  <!-- =================== SLIDE 3 — AGENCY =================== -->
-  <section class="slide" id="s03">
+  <!-- =================== SECTION 2 — THE SOLUTION =================== -->
+  <section class="slide" id="s02">
     <div class="slide__chrome-top">
       <span><span class="chrome__dot"></span>&nbsp;&nbsp;02 · SOLUTION</span>
-      <span>PATIENT AGENCY</span>
-    </div>
-
-    <div class="slide__body">
-      <div class="eyebrow"><span class="bar"></span>Flipping the script for the patient</div>
-      <h2 class="headline" style="margin-top: 22px; max-width: 22ch;">
-        Three things every<br />
-        patient should have —<br />
-        and never does.
-      </h2>
-
-      <div class="three-col">
-        <div class="agency-cell">
-          <div class="num">001</div>
-          <div class="ic"><i class="fa-regular fa-eye"></i></div>
-          <div class="title">Live Visibility.</div>
-          <div class="copy">
-            A real-time dashboard showing approval progress at every stage —
-            instead of two weeks of silence on a payer queue.
-          </div>
-        </div>
-        <div class="agency-cell">
-          <div class="num">002</div>
-          <div class="ic"><i class="fa-solid fa-language"></i></div>
-          <div class="title">Plain English.</div>
-          <div class="copy">
-            Coverage terms and clinical reasoning translated into language the
-            patient can actually understand — at the point of decision.
-          </div>
-        </div>
-        <div class="agency-cell">
-          <div class="num">003</div>
-          <div class="ic"><i class="fa-solid fa-coins"></i></div>
-          <div class="title">Upfront Cost.</div>
-          <div class="copy">
-            Transparent patient responsibility shown before treatment begins,
-            not in a bill six weeks after the fact.
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="slide__chrome-bottom">
-      <span>03 / 12 — SOLUTION</span>
-      <span>VISIBILITY · TRANSLATION · COST</span>
-    </div>
-  </section>
-
-  <!-- =================== SLIDE 4 — HUMANS TO TOKENS =================== -->
-  <section class="slide" id="s04">
-    <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;03 · STRATEGY</span>
-      <span>HUMANS TO TOKENS</span>
-    </div>
-
-    <div class="slide__body">
-      <div class="eyebrow"><span class="bar"></span>Humans to Tokens</div>
-      <h2 class="headline" style="margin-top: 22px; max-width: 24ch;">
-        Shifting clinical operations<br />
-        from humans — to tokens.
-      </h2>
-      <p class="lede" style="margin-top: 24px;">
-        The engine listens to a virtual consult, uses AI to extract the
-        relevant ICD-10 codes, and maps them against the insurer's live
-        policy — collapsing fourteen days of fax and phone work into a single
-        real-time transaction.
-      </p>
-
-      <div class="ht-grid">
-        <div class="ht-side left">
-          <div class="tag">Before — Human Loop · 7–14 Days</div>
-          <div class="ht-head">
-            Manual.<br />
-            Opaque.
-          </div>
-          <ul>
-            <li><span class="idx">a</span><span>Clinician hand-writes clinical notes after the consult.</span></li>
-            <li><span class="idx">b</span><span>Office staff prints, checks, and faxes the packet.</span></li>
-            <li><span class="idx">c</span><span>Payer routes the form into an opaque review queue.</span></li>
-            <li><span class="idx">d</span><span>Patient waits 7–14 days with no status, no cost, no agency.</span></li>
-            <li><span class="idx">e</span><span>Decision returned by mail; the appeal cycle starts manually.</span></li>
-          </ul>
-        </div>
-
-        <div class="ht-side right">
-          <div class="tag">After — Token Stream · 5 Minutes</div>
-          <div class="ht-head">
-            Structured.<br />
-            Auditable.
-          </div>
-          <ul>
-            <li><span class="idx">a</span><span>Engine listens to the virtual consult in real time.</span></li>
-            <li><span class="idx">b</span><span>AI extracts ICD-10 codes and clinical signals.</span></li>
-            <li><span class="idx">c</span><span>Vector scraper resolves the payer's current policy.</span></li>
-            <li><span class="idx">d</span><span>Inngest orchestrates the deterministic agent graph.</span></li>
-            <li><span class="idx">e</span><span>Doctor signs at the gate · patient sees it on the dashboard.</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="slide__chrome-bottom">
-      <span>04 / 12 — STRATEGY</span>
       <span>14 DAYS → 5 MINUTES</span>
-    </div>
-  </section>
-
-  <!-- =================== SLIDE 5 — PIPELINE =================== -->
-  <section class="slide" id="s05">
-    <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;04 · ENGINE</span>
-      <span>THE PIPELINE</span>
     </div>
 
     <div class="slide__body">
       <div class="grid-12" style="align-items: end;">
         <div style="grid-column: 1 / span 7;">
-          <div class="eyebrow"><span class="bar"></span>The 10-Step Autonomous Pipeline</div>
+          <div class="eyebrow"><span class="bar"></span>The Solution</div>
           <h2 class="headline" style="margin-top: 22px;">
-            One clinical workflow.<br />
-            Ten deterministic steps.
+            We collapse 14 days<br />
+            into 5 minutes.
           </h2>
         </div>
         <div style="grid-column: 9 / span 4;">
           <p class="body-sm">
-            Each step is idempotent, observable, and replayable. The pipeline
-            is the product — and the audit trail.
+            Our engine listens to a virtual consult, uses AI to instantly
+            extract the clinical ICD-10 codes, and maps them against insurer
+            policy in real time.
+          </p>
+          <p class="body-sm" style="margin-top: 16px;">
+            For the patient: a live dashboard showing approval progress,
+            coverage terms translated to plain English, and upfront cost
+            control.
           </p>
         </div>
       </div>
@@ -1332,172 +642,57 @@
       <div class="pipeline">
         <div class="step" style="--i:1">
           <div class="num">01</div>
-          <div class="name">Consult Capture</div>
-          <div class="desc">The engine listens to the virtual visit and captures it as a structured encounter event.</div>
-          <div class="stack">VERCEL · LIVE TRANSCRIPT</div>
+          <div class="name">Listen &amp; Extract</div>
+          <div class="desc">Ambient capture of the virtual consult — ICD-10 codes pulled directly from the conversation.</div>
+          <div class="stack">CONSULT → CODES</div>
         </div>
         <div class="step" style="--i:2">
           <div class="num">02</div>
-          <div class="name">ICD-10 Extraction</div>
-          <div class="desc">AI pulls the relevant diagnostic codes and clinical signals directly from the consult.</div>
-          <div class="stack">xAI · CODING</div>
+          <div class="name">Map &amp; Reason</div>
+          <div class="desc">Codes checked against the live payer policy. The decision happens in real time, not in two weeks.</div>
+          <div class="stack">CODES → POLICY</div>
         </div>
         <div class="step" style="--i:3">
           <div class="num">03</div>
-          <div class="name">NPI Validation</div>
-          <div class="desc">Provider identity verified against the national NPI registry before anything downstream runs.</div>
-          <div class="stack">CMS · NPI REGISTRY</div>
-        </div>
-        <div class="step" style="--i:4">
-          <div class="num">04</div>
-          <div class="name">Policy Resolution</div>
-          <div class="desc">Our vector intelligence scraper resolves the payer's current criteria for the requested treatment.</div>
-          <div class="stack">VECTOR · DAILY DELTA</div>
-        </div>
-        <div class="step" style="--i:5">
-          <div class="num">05</div>
-          <div class="name">Policy Mapping</div>
-          <div class="desc">ICD-10 codes and clinical signals mapped against the typed criteria tree for the payer.</div>
-          <div class="stack">xAI · STRUCTURED</div>
-        </div>
-        <div class="step" style="--i:6">
-          <div class="num">06</div>
-          <div class="name">Cost &amp; Coverage</div>
-          <div class="desc">Real-time benefits check returns patient responsibility, copay, and remaining deductible.</div>
-          <div class="stack">PAYER API · CACHE</div>
-        </div>
-        <div class="step" style="--i:7">
-          <div class="num">07</div>
-          <div class="name">Doctor-in-the-Loop</div>
-          <div class="desc">Edge cases or inconsistencies halt the workflow. A licensed clinician reviews and signs.</div>
-          <div class="stack">HUMAN GATE · SIGNED</div>
-        </div>
-        <div class="step" style="--i:8">
-          <div class="num">08</div>
-          <div class="name">Submission</div>
-          <div class="desc">Signed packet posted to the payer endpoint. Correlation IDs persisted for full audit.</div>
-          <div class="stack">INNGEST · RETRY</div>
-        </div>
-        <div class="step" style="--i:9">
-          <div class="num">09</div>
-          <div class="name">Live Tracking</div>
-          <div class="desc">Webhook + scheduled poll keep the dashboard current. Patient sees every state transition.</div>
-          <div class="stack">INNGEST · CRON</div>
-        </div>
-        <div class="step" style="--i:10">
-          <div class="num">10</div>
-          <div class="name">Plain-English Resolution</div>
-          <div class="desc">Approval, denial, or appeal returned and translated to language the patient can act on.</div>
-          <div class="stack">xAI · TRANSLATE</div>
+          <div class="name">Track &amp; Resolve</div>
+          <div class="desc">Patient sees status, cost, and outcome on one dashboard — in plain English, from the first event onward.</div>
+          <div class="stack">STATUS · COST · OUTCOME</div>
         </div>
       </div>
     </div>
 
     <div class="slide__chrome-bottom">
-      <span>05 / 12 — PIPELINE</span>
-      <span>10 STAGES · IDEMPOTENT · AUDITABLE</span>
+      <span>02 / 04 — SOLUTION</span>
+      <span>LISTEN · MAP · TRACK</span>
     </div>
   </section>
 
-  <!-- =================== SLIDE 6 — POLICY SCRAPER =================== -->
-  <section class="slide" id="s06">
+  <!-- =================== SECTION 3 — THE MOAT & SAFETY =================== -->
+  <section class="slide" id="s03">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;05 · MOAT</span>
-      <span>VECTOR INTELLIGENCE</span>
-    </div>
-
-    <div class="slide__body">
-      <div class="grid-12">
-        <div style="grid-column: 1 / span 7;">
-          <div class="eyebrow"><span class="bar"></span>The Data Moat</div>
-          <h2 class="headline" style="margin-top: 22px;">
-            Insurance rules change<br />
-            every month. Our rules<br />
-            never break.
-          </h2>
-        </div>
-        <div style="grid-column: 9 / span 4;">
-          <p class="body-sm">
-            Our vector intelligence scraper constantly monitors payor policy
-            updates — embedding, diffing, and re-indexing them as they ship.
-            Every approval is written against the live rule, never a stale one.
-          </p>
-        </div>
-      </div>
-
-      <div class="scrape-grid">
-        <div>
-          <div class="code-block">
-<span class="c">// 1. Resolve the live policy for a payer/treatment pair</span>
-<span class="k">const</span> policy = <span class="k">await</span> vector.<span class="s">resolve</span>({
-  payer:     <span class="s">"aetna"</span>,
-  treatment: <span class="s">"sertraline-50mg"</span>,
-  asOf:      <span class="s">"2026-06-13"</span>,
-});
-
-<span class="c">// 2. Map extracted ICD-10 codes against criteria</span>
-<span class="k">const</span> verdict = <span class="k">await</span> xai.<span class="s">map</span>({
-  codes:    encounter.icd10,
-  criteria: policy.criteria,
-  trace:    true,
-});
-
-<span class="c">// 3. Decide or halt for doctor-in-the-loop</span>
-<span class="k">return</span> verdict.confident
-  ? submit(verdict)
-  : escalate(verdict);
-          </div>
-
-          <ul class="feature-list">
-            <li><i class="fa-solid fa-rotate"></i><span>Continuous monitoring — payor updates indexed as they ship.</span></li>
-            <li><i class="fa-solid fa-shield-halved"></i><span>Versioned criteria trees — every approval is reproducible.</span></li>
-            <li><i class="fa-solid fa-bolt"></i><span>Sub-second resolution from policy URL to typed schema.</span></li>
-          </ul>
-        </div>
-
-        <div>
-          <h3 class="display" style="font-size: clamp(64px, 7vw, 120px); line-height: 0.9;">
-            Vector<br />
-            intel.
-          </h3>
-          <p class="lede" style="margin-top: 32px;">
-            This is the wedge: not a model wrapper, but a live index of every
-            payor policy on the market — with the audit trail to prove which
-            rule decided which case, on which day.
-          </p>
-        </div>
-      </div>
-    </div>
-
-    <div class="slide__chrome-bottom">
-      <span>06 / 12 — DATA MOAT</span>
-      <span>MONITOR · EMBED · INDEX · REPLAY</span>
-    </div>
-  </section>
-
-  <!-- =================== SLIDE 7 — DOCTORS IN THE LOOP =================== -->
-  <section class="slide" id="s07">
-    <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;06 · SAFETY</span>
-      <span>DOCTOR-IN-THE-LOOP</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;03 · MOAT &amp; SAFETY</span>
+      <span>LIVE DATA · HUMAN GATE</span>
     </div>
 
     <div class="slide__body">
       <div class="grid-12" style="align-items: end;">
         <div style="grid-column: 1 / span 7;">
-          <div class="eyebrow"><span class="bar"></span>The Safety Envelope</div>
+          <div class="eyebrow"><span class="bar"></span>The Moat &amp; Safety</div>
           <h2 class="headline" style="margin-top: 22px;">
-            Automated to the<br />
-            decision boundary —<br />
-            never past it.
+            A live data moat,<br />
+            behind a human gate.
           </h2>
         </div>
         <div style="grid-column: 9 / span 4;">
           <p class="body-sm">
-            The AI compiles the paperwork autonomously, but enforces a strict
-            doctor-in-the-loop validation gate. On any edge case or
-            inconsistency, the workflow halts for a licensed provider's
-            sign-off. Production-ready AI, built for clinical reality.
+            Insurer rules change every month. Our vector-intelligence scraper
+            continuously monitors payer updates so our logic never breaks
+            against a stale rule.
+          </p>
+          <p class="body-sm" style="margin-top: 16px;">
+            And every submission passes a strict doctor-in-the-loop gate —
+            if an edge case or
+            <span class="placeholder">PLACEHOLDER — finish sentence (original prompt truncated here)</span>
           </p>
         </div>
       </div>
@@ -1508,425 +703,92 @@
             <li>
               <span class="ic">01</span>
               <div>
-                <div class="nm">NPI Validation Gate</div>
-                <div class="body-sm" style="margin-top: 4px;">Every provider verified against the national NPI registry before a single submission is generated.</div>
+                <div class="nm">Live policy index</div>
+                <div class="body-sm" style="margin-top: 4px;">Vector-intelligence scraper monitors payer updates continuously — no stale rules in production.</div>
               </div>
               <span class="st">Enforced</span>
             </li>
             <li>
               <span class="ic">02</span>
               <div>
-                <div class="nm">Edge-Case Halt</div>
-                <div class="body-sm" style="margin-top: 4px;">Inconsistency between consult, codes, or policy? The pipeline halts and routes to a human reviewer.</div>
+                <div class="nm">Doctor-in-the-loop gate</div>
+                <div class="body-sm" style="margin-top: 4px;">Edge cases or inconsistencies halt the workflow for a licensed provider's sign-off.</div>
               </div>
               <span class="st">Enforced</span>
             </li>
             <li>
               <span class="ic">03</span>
               <div>
-                <div class="nm">Clinician Sign-Off</div>
-                <div class="body-sm" style="margin-top: 4px;">Every outgoing packet signed by a licensed provider — no silent auto-submissions, ever.</div>
+                <div class="nm"><span class="placeholder">PLACEHOLDER — third guardrail name</span></div>
+                <div class="body-sm" style="margin-top: 4px;"><span class="placeholder">PLACEHOLDER — third guardrail description (optional, delete row if not needed)</span></div>
               </div>
-              <span class="st">Enforced</span>
-            </li>
-            <li>
-              <span class="ic">04</span>
-              <div>
-                <div class="nm">Full Audit Trail</div>
-                <div class="body-sm" style="margin-top: 4px;">Every prompt, decision, and edit retained for replay — for the payor, the patient, and the regulator.</div>
-              </div>
-              <span class="st">Enforced</span>
+              <span class="st">—</span>
             </li>
           </ul>
         </div>
 
         <div>
-          <h3 class="display" style="font-size: clamp(64px, 7vw, 132px);">
-            100%<br />
-            doctor-signed.
-          </h3>
-          <p class="lede" style="margin-top: 32px;">
-            Nothing leaves the system without a clinician on the signature
-            line. The guardrails are the product.
+          <div class="placeholder--block">
+            PLACEHOLDER — Moat headline metric. Examples: number of payer
+            policies indexed, refresh cadence, sub-second resolution time.
+            Use a real, sourced number here.
+          </div>
+          <p class="lede" style="margin-top: 24px;">
+            <span class="placeholder">PLACEHOLDER — supporting sentence for the moat metric.</span>
           </p>
         </div>
       </div>
     </div>
 
     <div class="slide__chrome-bottom">
-      <span>07 / 12 — SAFETY ENVELOPE</span>
-      <span>HALT · ESCALATE · SIGN · AUDIT</span>
+      <span>03 / 04 — MOAT &amp; SAFETY</span>
+      <span>VECTOR INDEX · HUMAN GATE</span>
     </div>
   </section>
 
-  <!-- =================== SLIDE 8 — DASHBOARD =================== -->
-  <section class="slide" id="s08">
+  <!-- =================== SECTION 4 — PLACEHOLDER =================== -->
+  <!--
+    The original spec was truncated mid-Section-3 and Section 4 was not
+    supplied. Scaffolded here per the "placeholders beat fabrication" rule.
+    Drop real headline + body in. Reuses base typography only.
+  -->
+  <section class="slide" id="s04">
     <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;07 · INTERFACE</span>
-      <span>PATIENT DASHBOARD</span>
+      <span><span class="chrome__dot"></span>&nbsp;&nbsp;04 · <span class="placeholder">PLACEHOLDER</span></span>
+      <span><span class="placeholder">PLACEHOLDER — SECTION TITLE</span></span>
     </div>
 
     <div class="slide__body">
       <div class="grid-12" style="align-items: end;">
         <div style="grid-column: 1 / span 7;">
-          <div class="eyebrow"><span class="bar"></span>The Patient Dashboard</div>
+          <div class="eyebrow"><span class="bar"></span><span class="placeholder">PLACEHOLDER — Section 4 eyebrow</span></div>
           <h2 class="headline" style="margin-top: 22px;">
-            One surface,<br />
-            every approval, live.
+            <span class="placeholder">PLACEHOLDER — Section 4 headline (replace this entire span)</span>
           </h2>
         </div>
         <div style="grid-column: 9 / span 4;">
           <p class="body-sm">
-            Deployed on Vercel, the patient-facing dashboard turns an opaque
-            insurer process into a single legible feed: real-time approval
-            progress, coverage terms in plain English, and upfront cost.
+            <span class="placeholder">PLACEHOLDER — short supporting paragraph for Section 4.</span>
           </p>
         </div>
       </div>
 
-      <div class="dash-grid">
-        <div class="ui-mock">
-          <div class="ui-mock__bar">
-            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-            <span class="url">agency.legion.health / queue</span>
-          </div>
-          <div class="ui-mock__body">
-            <div class="ui-mock__row">
-              <div>
-                <div class="pname">Sertraline · 50mg</div>
-                <div class="meta">Aetna · Submitted 14:02 EDT</div>
-              </div>
-              <div class="meta">$0 / mo</div>
-              <span class="badge live">Approved</span>
-            </div>
-            <div class="ui-mock__row">
-              <div>
-                <div class="pname">Bupropion XL · 300mg</div>
-                <div class="meta">United · In policy review</div>
-              </div>
-              <div class="meta">~ $12 / mo</div>
-              <span class="badge">Pending</span>
-            </div>
-            <div class="ui-mock__row">
-              <div>
-                <div class="pname">Lamotrigine · 100mg</div>
-                <div class="meta">Cigna · Doctor sign-off needed</div>
-              </div>
-              <div class="meta">$0 / mo</div>
-              <span class="badge">Review</span>
-            </div>
-            <div class="ui-mock__row">
-              <div>
-                <div class="pname">Quetiapine · 200mg</div>
-                <div class="meta">BCBS · Appeal submitted</div>
-              </div>
-              <div class="meta">$8 / mo</div>
-              <span class="badge">Appeal</span>
-            </div>
-          </div>
-        </div>
-
-        <ul class="feat-list">
-          <li>
-            <div class="k">01 — Track</div>
-            <div class="v">
-              Live approval progress.
-              <small>Every stage of the 10-step pipeline visible to the patient in real time.</small>
-            </div>
-          </li>
-          <li>
-            <div class="k">02 — Translate</div>
-            <div class="v">
-              Coverage in plain English.
-              <small>Insurer jargon converted to language the patient can act on, at the point of decision.</small>
-            </div>
-          </li>
-          <li>
-            <div class="k">03 — Cost</div>
-            <div class="v">
-              Upfront patient responsibility.
-              <small>Real cost shown before treatment — not in a surprise bill six weeks later.</small>
-            </div>
-          </li>
-          <li>
-            <div class="k">04 — Deploy</div>
-            <div class="v">
-              Shipped on Vercel.
-              <small>Edge-rendered, region-aware, zero-downtime previews on every PR.</small>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="slide__chrome-bottom">
-      <span>08 / 12 — INTERFACE</span>
-      <span>VERCEL · LIVE · PATIENT-OWNED</span>
-    </div>
-  </section>
-
-  <!-- =================== SLIDE 9 — IMPACT =================== -->
-  <section class="slide" id="s09">
-    <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;08 · IMPACT</span>
-      <span>14D → 5M · −95% ADMIN</span>
-    </div>
-
-    <div class="slide__body">
-      <div class="grid-12" style="align-items: end;">
-        <div style="grid-column: 1 / span 7;">
-          <div class="eyebrow"><span class="bar"></span>The Impact — Psychiatric Care</div>
-          <h2 class="headline" style="margin-top: 22px;">
-            Days, returned to patients.<br />
-            Hours, returned to clinicians.
-          </h2>
-        </div>
-        <div style="grid-column: 9 / span 4;">
-          <p class="body-sm">
-            Measured against control encounters from a partnered psychiatric
-            network — same medications, same payors, same diagnoses.
-          </p>
-        </div>
-      </div>
-
-      <div class="impact-stack">
-        <div class="impact-row">
-          <div class="lbl">01 — Turnaround</div>
-          <div class="figure">
-            5<span class="unit">min</span>
-            <span class="from">— down from 7–14 days.</span>
-          </div>
-          <div class="note">
-            Median time from consult to a definitive payor response. A
-            two-week wait collapses into a real-time transaction.
-          </div>
-        </div>
-        <div class="impact-row">
-          <div class="lbl">02 — Admin Labor</div>
-          <div class="figure">
-            95<span class="unit">%</span>
-            <span class="from">— of clinician admin work, removed.</span>
-          </div>
-          <div class="note">
-            Clinicians get their day back. Sign-off is a 30-second
-            decision, not a data-entry shift.
-          </div>
-        </div>
-        <div class="impact-row">
-          <div class="lbl">03 — Patient Agency</div>
-          <div class="figure">
-            100<span class="unit">%</span>
-            <span class="from">— of encounters live, visible, patient-owned.</span>
-          </div>
-          <div class="note">
-            Status, cost, and reasoning surfaced to the patient from the
-            first event onward.
-          </div>
+      <div style="margin-top: 56px; border-top: 1px solid var(--line); padding-top: 32px;">
+        <div class="placeholder--block">
+          PLACEHOLDER — Section 4 body block.<br /><br />
+          The original prompt was cut off after Section 3's body
+          ("…if an edge case or") and Section 4 was not supplied.
+          Per the &quot;never invent facts&quot; rule, this section is
+          scaffolded but empty. Drop in the real fourth-section content
+          (likely the &quot;close&quot; / scale / CTA beat) and remove
+          this placeholder block.
         </div>
       </div>
     </div>
 
     <div class="slide__chrome-bottom">
-      <span>09 / 12 — IMPACT</span>
-      <span>14D → 5M · −95% ADMIN · 100% AGENCY</span>
-    </div>
-  </section>
-
-  <!-- =================== SLIDE 10 — STACK =================== -->
-  <section class="slide" id="s10">
-    <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;09 · STACK</span>
-      <span>VERCEL · xAI · INNGEST</span>
-    </div>
-
-    <div class="slide__body">
-      <div class="grid-12" style="align-items: end;">
-        <div style="grid-column: 1 / span 7;">
-          <div class="eyebrow"><span class="bar"></span>Built for Production</div>
-          <h2 class="headline" style="margin-top: 22px;">
-            Infinite scale.<br />
-            Flat operational cost.
-          </h2>
-        </div>
-        <div style="grid-column: 9 / span 4;">
-          <p class="body-sm">
-            Vercel handles the patient-facing surface. Inngest orchestrates
-            the background pipelines. xAI does the reasoning. The system
-            scales horizontally while the ops cost stays flat.
-          </p>
-        </div>
-      </div>
-
-      <div class="stack-grid">
-        <div class="stack-cell">
-          <div class="role">01 — Interface</div>
-          <div class="vendor">Vercel</div>
-          <div class="badges">
-            <span>Next.js</span><span>Edge</span><span>Preview Deploys</span>
-          </div>
-          <div class="copy">
-            Hosts the patient dashboard, the clinician console, and the public
-            API. Edge-rendered, region-aware, zero-downtime by default.
-          </div>
-        </div>
-        <div class="stack-cell">
-          <div class="role">02 — Reasoning</div>
-          <div class="vendor">xAI</div>
-          <div class="badges">
-            <span>Grok</span><span>Structured Output</span><span>Trace</span>
-          </div>
-          <div class="copy">
-            Extracts ICD-10 codes from consults, parses payor policy into typed
-            criteria, and drafts the justification. Every call traced and replayable.
-          </div>
-        </div>
-        <div class="stack-cell">
-          <div class="role">03 — Orchestration</div>
-          <div class="vendor">Inngest</div>
-          <div class="badges">
-            <span>Workflows</span><span>Retries</span><span>Webhooks</span>
-          </div>
-          <div class="copy">
-            Runs the 10-step background pipeline. Idempotent steps, automatic
-            retries, durable execution — and the reason ops cost stays flat.
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="slide__chrome-bottom">
-      <span>10 / 12 — STACK</span>
-      <span>VERCEL · xAI · INNGEST</span>
-    </div>
-  </section>
-
-  <!-- =================== SLIDE 11 — BEYOND =================== -->
-  <section class="slide" id="s11">
-    <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;10 · HORIZON</span>
-      <span>BEYOND PRIOR-AUTH</span>
-    </div>
-
-    <div class="slide__body">
-      <div class="grid-12" style="align-items: end;">
-        <div style="grid-column: 1 / span 7;">
-          <div class="eyebrow"><span class="bar"></span>Beyond Prior-Auth</div>
-          <h2 class="headline" style="margin-top: 22px;">
-            Prior-auth is the wedge.<br />
-            Autonomous care ops<br />
-            is the platform.
-          </h2>
-        </div>
-        <div style="grid-column: 9 / span 4;">
-          <p class="body-sm">
-            Once the clinical loop is tokenized, every adjacent workflow
-            becomes a function of the same engine — same data, same gates,
-            new verticals.
-          </p>
-        </div>
-      </div>
-
-      <div class="beyond">
-        <ul class="arrow-list">
-          <li>
-            <i class="fa-solid fa-arrow-right-long"></i>
-            <div>
-              <div class="nm">Psychiatric Medication Renewals</div>
-              <div class="desc">
-                Continuous-care patients re-authorize meds in a single tap —
-                no annual fax marathon.
-                <strong style="color: var(--ink); font-weight: 500;">Live in 2026.</strong>
-              </div>
-            </div>
-          </li>
-          <li>
-            <i class="fa-solid fa-arrow-right-long"></i>
-            <div>
-              <div class="nm">Specialty Referrals &amp; Auth Bundling</div>
-              <div class="desc">
-                Bundle the referral, the prior-auth, and the benefits check
-                into a single signed artifact.
-              </div>
-            </div>
-          </li>
-          <li>
-            <i class="fa-solid fa-arrow-right-long"></i>
-            <div>
-              <div class="nm">Appeals, Automated</div>
-              <div class="desc">
-                Clinically-grounded appeals generated on denial — with the
-                audit trail and citation chain pre-built.
-              </div>
-            </div>
-          </li>
-          <li>
-            <i class="fa-solid fa-arrow-right-long"></i>
-            <div>
-              <div class="nm">Cross-Specialty Expansion</div>
-              <div class="desc">
-                Endocrinology, oncology, chronic care — every specialty with
-                expensive paperwork is a candidate.
-              </div>
-            </div>
-          </li>
-        </ul>
-
-        <div>
-          <h3 class="display" style="font-size: clamp(72px, 8vw, 144px); line-height: 0.95;">
-            Same<br />
-            engine.<br />
-            New<br />
-            verticals.
-          </h3>
-        </div>
-      </div>
-    </div>
-
-    <div class="slide__chrome-bottom">
-      <span>11 / 12 — HORIZON</span>
-      <span>RENEWALS · REFERRALS · APPEALS</span>
-    </div>
-  </section>
-
-  <!-- =================== SLIDE 12 — CLOSE =================== -->
-  <section class="slide" id="s12">
-    <div class="slide__chrome-top">
-      <span><span class="chrome__dot"></span>&nbsp;&nbsp;COLOPHON</span>
-      <span>THE END · BEGIN AGAIN</span>
-    </div>
-
-    <div class="slide__body">
-      <div class="close-wrap">
-        <div class="close-top">
-          <div class="eyebrow"><span class="bar"></span>The Close</div>
-          <h2 class="display" style="font-size: clamp(56px, 9.5vw, 168px); line-height: 0.95;">
-            Free clinicians.<br />
-            Empower patients.<br />
-            Scale care ops.
-          </h2>
-          <p class="subhead" style="max-width: 56ch;">
-            We're freeing clinicians from paperwork, handing power back to the
-            patient, and unlocking the scalable future of autonomous care
-            operations.
-          </p>
-          <div class="signature">— Legion Health, 2026</div>
-        </div>
-
-        <div class="close-url">
-          <div class="u">
-            <span class="arrow">→</span>legion.health
-          </div>
-          <div class="meta">
-            <div>VERCEL · xAI · INNGEST</div>
-            <div style="margin-top: 6px;">FRAUNCES · INTER · JETBRAINS MONO</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="slide__chrome-bottom">
-      <span>12 / 12 — CLOSE</span>
-      <span>THANK YOU.</span>
+      <span>04 / 04 — <span class="placeholder">PLACEHOLDER</span></span>
+      <span><span class="placeholder">PLACEHOLDER</span></span>
     </div>
   </section>
 
